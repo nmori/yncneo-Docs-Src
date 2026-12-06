@@ -34,10 +34,8 @@
 
 ## 開発版をダウンロード
 
-### v3.2.22 [ダウンロード](https://machanbazaar.com/wp-content/uploads/2026/12/YNCNEO_v3.2.22.zip)
+### v3.2.24 [ダウンロード](https://machanbazaar.com/wp-content/uploads/2026/12/YNCNEO_v3.2.24.zip)
 
-- オフライン認識の精度を高める機能追加
- 
 - 【重要】FANBOX支援プロモーションコードが変更になっています。支援者のかたは、FANBOXからコードを再取得ください
 
 ## 旧版をダウンロード

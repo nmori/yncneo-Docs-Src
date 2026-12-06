@@ -640,7 +640,7 @@ http://localhost:11900/api/command?target=<プラグイン識別名>&command=<�
                     'vrchat',
                     'virtualcast',
                     'unity',
-                    'neosvr'
+                    'resonite'
                 ]
             }
         ]
@@ -670,7 +670,7 @@ http://localhost:11900/api/command?target=<プラグイン識別名>&command=<�
     |vrchat       |VRChatプラグイン　　　　　　　　　　|
     |virtualcast   |VirtualCastプラグイン　　　　　　　　　　|
     |unity         |VMCプラグイン　　　　　　　　　　|
-    |neosvr       |NeosVRプラグイン　　　　　　　　　　|
+    |resonite (旧 neosvr)|Resonite プラグイン　　　　　　　　　　|
 
 * 指定したOSC通信をプラットフォームに送信します。
 * statusがfailureの場合は、プラグインが無効な場合など要求が出せなかった場合にでます。
@@ -1069,12 +1069,12 @@ http://localhost:11900/api/command?target=<プラグイン識別名>&command=<�
         http://localhost:11900/api/command?target=Plugin_ClusterTrigger&command=exec&tag=Trig1
     ```
 
-## NeosVRプラグイン
+## Resonite プラグイン
 
-* NeosVRと通信してトリガーをかけることができます。
+* Resoniteと通信してトリガーをかけることができます。
 
 !!! Tech "使用条件"
-    * NeosVRプラグインをONにしていること
+    * Resonite プラグインをONにしていること
     * ゆかコネNEO v2.0～で有効
 
 ### メッセージの遠隔発火

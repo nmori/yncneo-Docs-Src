@@ -146,7 +146,7 @@ Windowsの他の機能と連携できます。
 |clusterチャット転送|clusterのチャットに自分の声を表示できる|[詳しく見る](plugin_clustertransfer.md)|
 |バーチャルキャスト連携|バーチャルキャストで字幕を表示できる|[詳しく見る](plugin_vcas.md)|
 |VRChat OSC連携|VRChatで自分の声を字幕として表示できる|[詳しく見る](plugin_vrchat_osc.md)|
-|NeosVR 連携|NeosVRで字幕を表示できる|[詳しく見る](plugin_neosvr.md)|
+|Resonite 連携|Resoniteで字幕を表示できる|[詳しく見る](plugin_neosvr.md)|
 |Discord BOT連携|Discordのチャットに自動で字幕を送信できる|[詳しく見る](plugin_dicord.md)|
 |Discord Webhook連携|Discordのチャンネルに字幕を転送できる|[詳しく見る](plugin_dicordwebhook.md)|
 |Notion連携|Notionに字幕内容を自動記録できる|[詳しく見る](plugin_notion.md)|

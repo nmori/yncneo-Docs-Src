@@ -2,8 +2,13 @@
 !!! info ""
     ゆかコネNEO **v3.0** のドキュメントです。v2.3 をお使いの方は [v2.3 版のこのページ](../../v2.3/plugin/plugin_teamswebhook.md) を、違いを知りたい方は [v2.3 から v3.0 への移行](../../mig/mig_neo_v3.0.md) をご覧ください。
 
+!!! warning "以前の受信 Webhook (コネクタ) の URL は使えません"
+    Microsoft が Teams の Office 365 コネクタを 2026 年 5 月 18〜22 日に止めたため、チャネルの「コネクタ」で作った受信 Webhook の URL (`…webhook.office.com/webhookb2/…`) にはもう投稿できません。
+    下の [具体的な使い方](#具体的な使い方) のとおり、Teams の「ワークフロー」で URL を作り直して貼り直してください。古い URL のままだと、プラグインの状態が「エラー」になります。
+    (出典: [Microsoft 365 Developer Blog](https://devblogs.microsoft.com/microsoft365dev/retirement-of-office-365-connectors-within-microsoft-teams/))
+
 !!! Info "前提条件"
-    * Webhook URL登録するためには Microsoft アカウントが必要です。
+    * Teams の「ワークフロー」を作れる Microsoft アカウントが必要です。
     * プラグインは v2.0.115から同梱されています
 
 ## このプラグインで出来ること
@@ -28,33 +33,28 @@ Teams のチャネルへ字幕を流します。
 
 | 項目 | 説明 |
 |:--|:--|
-| Webhook URL | Teams のチャネルで作った受信 Webhook の URL を貼り付けます。空のままだと何も送りません。入力は伏せ字で表示されます。「表示」を押すと中身を確かめられます（もう一度押すと伏せます） |
+| Webhook URL | Teams の「ワークフロー」で、Webhook を受けてチャネルに投稿するワークフローを作り、その URL を貼り付けます。以前の受信 Webhook (コネクタ) の URL は 2026 年 5 月に使えなくなりました。空のままだと何も送りません。入力は伏せ字で表示されます。「表示」を押すと中身を確かめられます（もう一度押すと伏せます） |
 
 **送り方**
 
 | 項目 | 説明 |
 |:--|:--|
 | ☑ 多言語で送る | 母国語だけでなく、翻訳もまとめて送ります。（既定：OFF） |
-| ☑ アダプティブカードで送る | 素の文ではなく、表の形に整えて送ります。（既定：OFF） |
+
+字幕はいつもカード形式 (アダプティブカード) で送ります。Teams のワークフローはカード形式しか受け付けないためです (以前の「アダプティブカードで送る」の切り替えは無くなりました)。
 
 ## 具体的な使い方
 
-* まず、Teamsクライアントの書き込みたいｃｈのメニューからコネクタ画面をだします
+1. Teams で、字幕を流したいチャネルの名前の右の **…** (その他のオプション) → **ワークフロー** を開きます。
+2. テンプレートから **「Webhook 要求を受信したらチャネルに投稿する」** (英語の画面では *Post to a channel when a webhook request is received*) を選びます。
+3. ワークフローの名前を決め、サインインを確かめて **次へ** を押します。
+4. 投稿先のチームとチャネルを選び、**ワークフローを追加** を押します。
+5. 表示された URL をコピーし、このプラグインの設定の **Webhook URL** に貼り付けて **OK** を押します。
+6. 認識が終わるごとに、チャネルへ投稿されます。
 
-![Teams](images/plugin_teamswebhook_p3.png)
+!!! note "投稿する人の名前とアイコン"
+    ワークフローから届いた投稿は、ワークフローを作った人 (または Workflows のボット) の名前で表示されます。名前やアイコンを字幕ごとに変えることはできません。
 
-* Incomming Webhookを探して、構成をおします
+!!! tip "この URL は秘密です"
+    URL を知っている人は誰でもそのチャネルへ投稿できます。配信の画面に映したり、人に渡したりしないでください。
 
-![Teams](images/plugin_teamswebhook_p4.png)
-
-* 表示名を決めて設定します
-
-![Teams](images/plugin_teamswebhook_p5.png)
-
-* URLが発行されます。このアドレスをゆかコネNEOに設定します。
-
-![Teams](images/plugin_teamswebhook_p6.png)
-
-* 認識が終わるごとに、転送されます。
-
-![Teams](images/plugin_teamswebhook_p7.png)

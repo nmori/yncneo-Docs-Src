@@ -34,9 +34,9 @@
 
 ## 開発版をダウンロード
 
-### v3.2.28 [ダウンロード](https://machanbazaar.com/wp-content/uploads/2026/12/YNCNEO_v3.2.28.zip)
+### v3.2.29 [ダウンロード](https://machanbazaar.com/wp-content/uploads/2026/12/YNCNEO_v3.2.29.zip)
 
-- セキュリティアップデート
+- VST3対応(SyncueSong VSTなど)
 
 - 【重要】FANBOX支援プロモーションコードが変更になっています。支援者のかたは、FANBOXからコードを再取得ください
 

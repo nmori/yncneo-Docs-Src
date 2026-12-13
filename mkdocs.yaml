@@ -209,6 +209,7 @@ plugins:
           'v3.0/qa/support_lv.md': 'v3.0/qa/faq.md'
           'v2.3/qa/support_lv.md': 'v2.3/qa/faq.md'
           'ai_docs/INDEX.md': 'v3.0/ai_docs/INDEX.md'
+          'ai_docs/AGENTS.md': 'v3.0/ai_docs/AGENTS.md'
           'ai_docs/FAQ_TROUBLESHOOTING.md': 'v3.0/ai_docs/FAQ_TROUBLESHOOTING.md'
           'ai_docs/PLUGINS_REFERENCE.md': 'v3.0/ai_docs/PLUGINS_REFERENCE.md'
           'ai_docs/QUICKSTART_SCENARIOS.md': 'v3.0/ai_docs/QUICKSTART_SCENARIOS.md'
@@ -236,6 +237,7 @@ nav:
       - TOP: 'index.md'
       - ゆかコネとは: 'about_ync.md'
       - できること: 'spec.md'
+      - 無料・オフライン・送り先: 'safety.md'
       - ダウンロード: 'download.md'
       - 利用者の声: 'usecase.md'
       - 利用規約: 'system_info.md'
@@ -383,6 +385,7 @@ nav:
         - 外部と通信をしたくない場合: 'v3.0/qa/network.md'
       - AIエージェント向け:
         - 検索インデックス: 'v3.0/ai_docs/INDEX.md'
+        - MCP で使う (英語): 'v3.0/ai_docs/AGENTS.md'
         - トラブルシュート: 'v3.0/ai_docs/FAQ_TROUBLESHOOTING.md'
         - プラグイン: 'v3.0/ai_docs/PLUGINS_REFERENCE.md'
         - クイックスタート: 'v3.0/ai_docs/QUICKSTART_SCENARIOS.md'

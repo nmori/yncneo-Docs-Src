@@ -5,6 +5,10 @@
 **ゆかコネは声を字幕にして、多言語に翻訳できる配信支援ツール。**  
 難しい設定は必要なく、声を話すだけでリアルタイムに字幕にできます！
 
+<div class="concept-video">
+  <video src="videos/top_concept.mp4" autoplay muted loop playsinline preload="auto" aria-label="ゆかコネのコンセプト動画"></video>
+</div>
+
 ## あなたは何をしたいですか？
 
 <div class="purpose-grid">

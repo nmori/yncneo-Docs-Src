@@ -39,17 +39,17 @@
 
 ## リリース版をダウンロード
 
-### v3.2.19 [ダウンロード](https://machanbazaar.com/wp-content/uploads/2026/12/YNCNEO_v3.2.19.zip)
+### v3.2.31 [ダウンロード](https://machanbazaar.com/wp-content/uploads/2026/12/YNCNEO_v3.2.31.zip)
 
-- わかばモード
+- 動作工程改善による速度調整
 
 - 【重要】FANBOX支援プロモーションコードが変更になっています。支援者のかたは、FANBOXからコードを再取得ください
 
 ## 開発版をダウンロード
 
-### v3.2.31 [ダウンロード](https://machanbazaar.com/wp-content/uploads/2026/12/YNCNEO_v3.2.31.zip)
+### v3.2.32 [ダウンロード](https://machanbazaar.com/wp-content/uploads/2026/12/YNCNEO_v3.2.32.zip)
 
-- 動作工程改善による速度調整
+- 発話時、アバターへ口形データを送れる機能を追加
 
 - 【重要】FANBOX支援プロモーションコードが変更になっています。支援者のかたは、FANBOXからコードを再取得ください
 

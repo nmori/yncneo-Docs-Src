@@ -47,9 +47,9 @@
 
 ## 開発版をダウンロード
 
-### v3.2.32 [ダウンロード](https://machanbazaar.com/wp-content/uploads/2026/12/YNCNEO_v3.2.32.zip)
+### v3.2.33 [ダウンロード](https://machanbazaar.com/wp-content/uploads/2026/12/YNCNEO_v3.2.33.zip)
 
-- 発話時、アバターへ口形データを送れる機能を追加
+- テンプレ追加、読み上げ・表示の再調整
 
 - 【重要】FANBOX支援プロモーションコードが変更になっています。支援者のかたは、FANBOXからコードを再取得ください
 

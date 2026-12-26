@@ -1,8 +1,5 @@
 # 支援について
 
-<!-- version-banner -->
-<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/support/support_summary.md)</p>
-
 
 !!! Info "支援は必須ではありません"
     このプログラムは支援がなくても使えるフリーソフトウェアです。

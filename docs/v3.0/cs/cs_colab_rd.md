@@ -1,8 +1,5 @@
 # 画面共有でコラボ字幕を出す { #top }
 
-<!-- version-banner -->
-<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/cs/cs_colab_rd.md)</p>
-
 !!! Info "前提条件"
     *とにかく手軽にやりたい
     *音声認識ができるところまで導入ができている

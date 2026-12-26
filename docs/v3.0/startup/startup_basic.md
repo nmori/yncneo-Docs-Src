@@ -1,8 +1,5 @@
 # 標準設定項目
 
-<!-- version-banner -->
-<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/startup/startup_basic.md)</p>
-
 設定の意味を調べるためのページです。**上から順に読む必要はありません。**
 
 * まだ字幕が出ていない方は → [はじめての字幕を出す](../guide/quickstart.md)

@@ -1,8 +1,5 @@
 # YouTube Live字幕送信 { #top }
 
-<!-- version-banner -->
-<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/plugin/plugin_youtube.md)</p>
-
 ## このプラグインで出来ること
 
 !!! Info "前提条件"

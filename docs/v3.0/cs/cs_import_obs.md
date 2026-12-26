@@ -1,8 +1,5 @@
 # 配信ソフトに字幕を取り込む
 
-<!-- version-banner -->
-<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/cs/cs_import_obs.md)</p>
-
 **つかんで、運んで、放す。** OBS なら、これだけで字幕が配信画面に乗ります。
 
 ## OBS Studio の場合 { #obs }

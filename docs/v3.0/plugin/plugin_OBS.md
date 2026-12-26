@@ -1,8 +1,5 @@
 # OBS連携 WSv4（～OBS27) { #top }
 
-<!-- version-banner -->
-<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/plugin/plugin_OBS.md)</p>
-
 ## このプラグインで出来ること
 
 !!! Info "このプラグインを使う前に"

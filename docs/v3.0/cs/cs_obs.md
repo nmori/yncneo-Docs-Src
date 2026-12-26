@@ -1,8 +1,5 @@
 # OBS Studioで字幕をきれいに出す
 
-<!-- version-banner -->
-<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/cs/cs_obs.md)</p>
-
 !!! Info "前提条件"
     * 配信にOBS Studioを使用している
     * OBS Studio のバージョンは v28以上

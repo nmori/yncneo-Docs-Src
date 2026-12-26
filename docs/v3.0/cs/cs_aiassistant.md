@@ -1,8 +1,5 @@
 # AIアシスタントを作る { #top }
 
-<!-- version-banner -->
-<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/cs/cs_aiassistant.md)</p>
-
 ## 事前準備
 
 !!! Info "前提条件"

@@ -1,8 +1,5 @@
 # 言葉の精度向上方法 { #top }
 
-<!-- version-banner -->
-<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/design/talk_quality.md)</p>
-
 ## 1.基本的には入力がすべて
 
 

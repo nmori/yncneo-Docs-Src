@@ -2,9 +2,6 @@
 
 <small>以前の名前は「強制整形」です。</small>
 
-<!-- version-banner -->
-<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/plugin/plugin_forcestyle.md)</p>
-
 ## このプラグインで出来ること
 
 !!! Info "前提条件"

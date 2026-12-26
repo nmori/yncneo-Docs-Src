@@ -1,8 +1,5 @@
 # Node.js アプリの配り方
 
-<!-- version-banner -->
-<p class="ver-note" markdown>v3 のページです。</p>
-
 !!! Info "内容について"
     この内容はサービス改良の中で予告なく改定されることがあります。利用者向けの説明は [Node.js アプリ連携](../plugin/plugin_nodehost.md) にあります。
 

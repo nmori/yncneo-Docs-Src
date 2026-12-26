@@ -1,6 +1,3 @@
-<!-- version-banner -->
-<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/qa/report.md)</p>
-
 
 !!! Notice "報告する前に"
     * コミュニティを確認してください。すでにレポートされている場合があります。

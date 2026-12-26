@@ -1,8 +1,5 @@
 # cluster チャット転送プラグイン
 
-<!-- version-banner -->
-<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/plugin/plugin_clustertransfer.md)</p>
-
 
 <div class="tips-box">
   <h4>このプラグインでできること</h4>

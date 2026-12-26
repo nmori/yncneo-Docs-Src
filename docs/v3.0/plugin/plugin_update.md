@@ -1,8 +1,5 @@
 # アップデート通知 { #top }
 
-<!-- version-banner -->
-<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/plugin/plugin_update.md)</p>
-
 **いまは、このプラグインは要りません。** v3.2.31 から、更新のお知らせはゆかコネNEO の中に入りました。
 
 ## 更新のしかた（v3.2.31 から） { #update }

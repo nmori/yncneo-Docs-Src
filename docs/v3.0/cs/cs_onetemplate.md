@@ -1,8 +1,5 @@
 # わんコメのテンプレートを使って字幕をだす
 
-<!-- version-banner -->
-<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/cs/cs_onetemplate.md)</p>
-
 !!! Info "前提条件"
     * [わんコメ](https://onecomme.com/) v3.2以上を使用していること
 

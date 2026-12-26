@@ -1,6 +1,6 @@
-# v3 のドキュメント
+# 画面の地図と早見表
 
-いま配布している v3（3.0〜3.2）のページです。自分の版が分からないときは[こちら](../versions.md)。
+「あの設定、どこだっけ？」のときに開くページです。画面の説明は v3 のものです（[版の確かめ方](../versions.md)）。
 
 <div class="purpose-grid">
   <a href="guide/quickstart/" class="purpose-card">

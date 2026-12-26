@@ -1,8 +1,5 @@
 # ゆかりねっととつなぐ
 
-<!-- version-banner -->
-<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/cs/cs_yukari.md)</p>
-
 !!! Info "前提条件"
     * [ゆかりねっと](http://www.okayulu.moe/) v1.0.8 がうごいていること<br>
     ※音声認識し字幕を表示するだけであれば、ゆかコネNEOだけで実現できます。<br>

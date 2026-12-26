@@ -1,8 +1,5 @@
 # ゆかコネ互換 { #top }
 
-<!-- version-banner -->
-<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/plugin/plugin_viewcompat.md)</p>
-
 ## このプラグインで出来ること
 
 * 旧来のゆかコネにある機能を移植しています。

@@ -1,8 +1,5 @@
 # 支援版で、もっと自然な英語にする
 
-<!-- version-banner -->
-<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/cs/cs_en_sp.md)</p>
-
 FANBOX で支援していただいている方は、Google・Microsoft・DeepL などの翻訳を、自分で契約せずに使えます。
 
 **用意するもの**：[FANBOX の支援](../support/support_howto.md)と、日本語の字幕が出ているゆかコネNEO（まだの方は[はじめての字幕を出す](../guide/quickstart.md)）

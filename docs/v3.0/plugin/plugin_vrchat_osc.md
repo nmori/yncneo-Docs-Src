@@ -1,8 +1,5 @@
 # VRChat向けOSCプラグイン
 
-<!-- version-banner -->
-<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/plugin/plugin_vrchat_osc.md)</p>
-
 
 !!! Info "前提条件"
     * [VRChat](https://vrchat.com/home/)が動作することが必要です

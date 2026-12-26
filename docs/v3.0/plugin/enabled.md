@@ -1,8 +1,5 @@
 # プラグインの有効化
 
-<!-- version-banner -->
-<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/plugin/enabled.md)</p>
-
 プラグインを使うと、読み上げ・OBS連携・VRChat連携など、ゆかコネNEO の機能を増やせます。
 どんなものがあるかは[プラグイン一覧](index.md)をご覧ください。
 

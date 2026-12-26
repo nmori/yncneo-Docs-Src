@@ -1,8 +1,5 @@
 # ヘルプが欲しいとき
 
-<!-- version-banner -->
-<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/qa/before_help.md)</p>
-
 
 ひとりで悩まなくて大丈夫です。使い方の質問は、[Discord のコミュニティ](https://discord.gg/h4r5HnR)で受け付けています。
 

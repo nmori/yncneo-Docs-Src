@@ -1,8 +1,5 @@
 # UDトークをつかったコラボ配信の設定
 
-<!-- version-banner -->
-<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/cs/cs_colab_udtalk.md)</p>
-
 !!! Info "前提条件"
     *自分が配信主である
     *自分はゆかコネNEOのセットアップが終わっている

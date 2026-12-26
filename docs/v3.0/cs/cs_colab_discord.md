@@ -1,8 +1,5 @@
 # Discordをつかったコラボ配信の設定
 
-<!-- version-banner -->
-<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/cs/cs_colab_discord.md)</p>
-
 !!! tip "相手にゆかコネを入れてもらえないとき"
     このページは、コラボ相手もゆかコネNEO を使う方法です。相手は Discord の通話に入るだけで、相手の声を字幕にしたいときは
     [Discord の通話の声を字幕にする（お試し版）](cs_colab_discord_voice.md) をご覧ください。

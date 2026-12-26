@@ -32,17 +32,15 @@
 
 新しい機能をいち早く試したい方向けです。試験中の機能が入っています。
 
-### v3.2.38 [ダウンロード](https://machanbazaar.com/wp-content/uploads/2026/12/YNCNEO_v3.2.38.zip)
+### v3.2.39 [ダウンロード](https://machanbazaar.com/wp-content/uploads/2026/12/YNCNEO_v3.2.39.zip)
 
-- 設定画面の並びと言葉を見直し、さがしやすく・読みやすくしました
+- 字幕テンプレート「切り抜き文字」を追加。続けて話すと字幕がすぐ消えることがある件を直しました
 
 - 【重要】FANBOX支援プロモーションコードが変更になっています。支援者のかたは、FANBOXからコードを再取得ください
 
-## 旧版をダウンロード { #old }
+## v2.3 を使っている方へ { #old }
 
-### v2.3.141 [ダウンロード](https://machanbazaar.com/wp-content/uploads/2026/11/YNCNEO_v2.3.141.zip)
-
-- UIの改善
+v2.3 はサポートを終了し、配布も終わりました。設定は v3 へ持っていけます。→ [v2.3 → v3 の移行](mig/mig_neo_v3.0.md)
 
 ## 入れかた { #install }
 

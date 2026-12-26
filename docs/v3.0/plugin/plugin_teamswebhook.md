@@ -1,8 +1,5 @@
 # Teams Webhook連携 { #top }
 
-<!-- version-banner -->
-<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/plugin/plugin_teamswebhook.md)</p>
-
 ## このプラグインで出来ること
 
 !!! warning "以前の受信 Webhook (コネクタ) の URL は使えません"

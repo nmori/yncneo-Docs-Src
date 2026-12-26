@@ -1,8 +1,5 @@
 # 表示時間の自動調整 { #top }
 
-<!-- version-banner -->
-<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/plugin/plugin_dynamickeeptime.md)</p>
-
 ## このプラグインで出来ること
 
 !!! Info "前提条件"

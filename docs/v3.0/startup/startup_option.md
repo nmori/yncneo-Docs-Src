@@ -1,8 +1,5 @@
 # オプション設定項目
 
-<!-- version-banner -->
-<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/startup/startup_option.md)</p>
-
 
 ふだんは触らなくてよい、こまかい設定の説明です。必要になったときに、ここへ戻ってきてください。
 

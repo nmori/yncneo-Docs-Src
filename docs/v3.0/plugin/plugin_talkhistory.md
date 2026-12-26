@@ -1,11 +1,12 @@
+# 会話の記録 { #top }
+
 <!-- version-banner -->
-!!! info ""
-    ゆかコネNEO **v3.0** のドキュメントです。v2.3 をお使いの方は [v2.3 版のこのページ](../../v2.3/plugin/plugin_talkhistory.md) を、違いを知りたい方は [v2.3 から v3.0 への移行](../../mig/mig_neo_v3.0.md) をご覧ください。
+<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/plugin/plugin_talkhistory.md)</p>
+
+## このプラグインで出来ること
 
 !!! Info "前提条件"
     * なし
-
-## このプラグインで出来ること
 
 * 音声認識で話した内容を全自動で記録・保存
 * Claude（AI）と連携して、過去の会話を検索・参照

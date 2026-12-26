@@ -1,8 +1,7 @@
 # 支援の方法
 
 <!-- version-banner -->
-!!! info ""
-    ゆかコネNEO **v3.0** のドキュメントです。v2.3 をお使いの方は [v2.3 版のこのページ](../../v2.3/support/support_howto.md) を、違いを知りたい方は [v2.3 から v3.0 への移行](../../mig/mig_neo_v3.0.md) をご覧ください。
+<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/support/support_howto.md)</p>
 
 PIXIV FANBOXの支援プランのいずれかに入ることで支援が可能です。
 !!! Tips "支援タイミングについて"

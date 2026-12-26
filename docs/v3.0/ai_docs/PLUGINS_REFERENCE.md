@@ -2,7 +2,7 @@
 
 <!-- version-banner -->
 !!! info ""
-    ゆかコネNEO **v3.0** のドキュメントです。v2.3 をお使いの方は [v2.3 版のこのページ](../../v2.3/ai_docs/PLUGINS_REFERENCE.md) を、違いを知りたい方は [v2.3 から v3.0 への移行](../../mig/mig_neo_v3.0.md) をご覧ください。
+    ゆかコネNEO **v3**（3.0〜3.2）のドキュメントです。v2.3 をお使いの方は [v2.3 版のこのページ](../../v2.3/ai_docs/PLUGINS_REFERENCE.md) を、違いを知りたい方は [v2.3 から v3.0 への移行](../../mig/mig_neo_v3.0.md) をご覧ください。
 
 
 > プラグインの設定は ConfigWindow (設定画面) を通じて行います。
@@ -22,13 +22,15 @@
     4. **VRChat OSC のシナリオ原稿で `TEXT` 行と素の行の送り先が入れ替わりました。**
        v2.3 の台本はエラーを出さずに逆に動きます。
 
-## 最近の変更（v3.0.14〜v3.0.18・AI 向け要約） { #recent }
+## 最近の変更（AI 向け要約） { #recent }
 
 案内の前に、ユーザーの版がこれより古くないか確かめてください（古い版には無い項目です）。
 
 | プラグイン | 変わったこと | 版 | 公式ページ |
 |:--|:--|:--|:--|
-| 辞書 | **セクション**（言い換え CSV の 3 列目／用語集の `#section` 列）とセクションごとのオン・オフ。操作パネルの「ライブ設定」でも切り替え。辞書ファイル未指定でも設定フォルダへ自動で作る。**3 列目にメモを書いていた CSV はそれがセクション名になる** | v3.0.16（辞書 v3.8） | [辞書](../plugin/plugin_dictionary.md#sections) |
+| **声でコマンド**（新規・`Plugin_Commander`） | 話した言葉で、OBS のシーン・翻訳の言語・ミュート・プラグインの入切・効果音・コメント送信などを動かす。既定は自分の声だけを受け付ける。ミュートは秒数を入れないと声では戻せない | v3.2.21 | [声でコマンド](../plugin/plugin_commander.md) |
+| 更新通知（`Plugin_Update`） | 本体に取り込み。プラグインは配られなくなった | v3.2.31 | [更新のしかた](../plugin/plugin_update.md) |
+| 辞書 | **セクション**（言い換え CSV の 3 列目／用語集の `#section` 列）とセクションごとのオン・オフ。運用の「ライブ設定」でも切り替え。辞書ファイル未指定でも設定フォルダへ自動で作る。**3 列目にメモを書いていた CSV はそれがセクション名になる** | v3.0.16（辞書 v3.8） | [辞書](../plugin/plugin_dictionary.md#sections) |
 | 正規表現 | 規則のセクションを「ライブ設定」でオン・オフ（オン・オフは設定画面には出ない） | v3.0.16 | [正規表現](../plugin/plugin_regexp.md#live) |
 | わんコメ連携 | ライブ設定の「送り先の枠」「受け取る枠」がプルダウン | v3.0.16 | [わんコメ連携](../plugin/Plugin_OCComm.md) |
 | 表示効果（文字強調） | 縁取りがなめらかになり前後の文字にかぶらない。PC のフォント・Web フォントを選べる | v3.0.14 | [表示拡張](../plugin/plugin_viewextend.md) |
@@ -100,7 +102,7 @@ Bouyomi / Browser / CaptionShare / ClipBoard / ClusterTransfer / ClusterTrigger 
 ### Plugin_PlayVoice - 読み上げプラグイン { #plugin_playvoice }
 **Purpose**: Multi-engine text-to-speech synthesis
 
-**v5.2（v3.0.0 beta 24～）**: 「読み上げと出力」に「パラメータを Jev に調整させる」（既定 OFF）／強さ 0～100%（既定 50%）。文ごとに勢い・気分・声の大きさを Jev に判定させ、話速・高さ・抑揚・音量を少し動かす。4 秒で間に合わなければいつもの調整で読む、失敗が続くと 1 分休止。Jev の鍵は本体の API キー画面で入れる。AssistantSeika のパスワード・CoeFont のアクセスキーも伏せ字になった。
+**v5.2（v3.0.0 beta 24～）**: 「読み上げと出力」に「声の調子を AI (Jev) に任せる」（既定 OFF）／強さ 0～100%（既定 50%）。文ごとに勢い・気分・声の大きさを Jev に判定させ、話速・高さ・抑揚・音量を少し動かす。4 秒で間に合わなければいつもの調整で読む、失敗が続くと 1 分休止。Jev の鍵は本体の API キー画面で入れる。AssistantSeika のパスワード・CoeFont のアクセスキーも伏せ字になった。
 
 #### ConfigWindow構造: 6タブ構成
 
@@ -198,22 +200,22 @@ Bouyomi / Browser / CaptionShare / ClipBoard / ClusterTransfer / ClusterTrigger 
 |---------|------|------|
 | 出力先 | ComboBox (`TTS_SpeakerDevice`) | オーディオ出力デバイス |
 | 音楽は重複させない | CheckBox (`isOnePlay`) | 同時再生制限 |
-| サウンドは直接再生する | CheckBox (`soundDirectly`) | 直接再生モード |
+| 読み上げプラグインを通さずに鳴らす | CheckBox (`soundDirectly`) | 直接再生モード |
 
 **DataGridView: 条件設定 (`dgv_Sound`)**
 
 | 列名 | 種類 | 説明 |
 |------|------|------|
 | モード(Mode) | ComboBox | 完全/一部/無効 |
-| 起動キーワード(Keyword) | TextBox | トリガー文字列 |
+| 起動フレーズ(Keyword) | TextBox | トリガー文字列 |
 | 音源ファイル(File) | TextBox | 音声ファイルパス |
 | 再生前遅延(Delay[ms]) | TextBox | 再生前待機時間 |
 | 再生後遅延(Delay[ms]) | TextBox | 再生後待機時間 |
 | 再生モード(Play mode) | ComboBox | 非同期(Async)/同期(Sync) |
-| 文字差し替え(Replace) | CheckBox | テキスト置換有効 |
-| 読み上げ文字(Caption) | TextBox | 置換後テキスト |
-| 後処理(Pre/Post) | CheckBox | 後処理フラグ |
-| TTS無効化(No TTS) | CheckBox | 読み上げスキップ |
+| 字幕を置き換える(Replace) | CheckBox | テキスト置換有効 |
+| 置き換えたあとの文(Caption) | TextBox | 置換後テキスト |
+| 翻訳のあとで動かす(Pre/Post) | CheckBox | 後処理フラグ |
+| 読み上げない(No TTS) | CheckBox | 読み上げスキップ |
 
 **CSV操作パネル**:
 - `ロード(Load)`: CSVから読み込み
@@ -241,7 +243,7 @@ Bouyomi / Browser / CaptionShare / ClipBoard / ClusterTransfer / ClusterTrigger 
 
 | GUI要素 | 種類 | デフォルト | 説明 |
 |---------|------|------------|------|
-| 通信先アドレス | TextBox (`OBSAddr`) | 127.0.0.1 | OBS WebSocket IP |
+| 接続先 | TextBox (`OBSAddr`) | 127.0.0.1 | OBS WebSocket IP |
 | ポート番号 | NumericUpDown (`OBSPort`) | 4455 | WebSocket ポート |
 | パスワード | TextBox (`OBSPass`) | - | WebSocket パスワード (マスク表示) |
 
@@ -386,7 +388,7 @@ Bouyomi / Browser / CaptionShare / ClipBoard / ClusterTransfer / ClusterTrigger 
 
 #### 設定画面: WPF 共通土台・7 ページ（v2.7 / v3.0.0 beta 24〜）
 
-つなぐ／送るもの／VRChat に合わせる／音声コマンド／OSC コマンド／シナリオロール／YNC Msg。詳細は [VRChat OSC連携](../plugin/plugin_vrchat_osc.md)。
+つなぐ／送るもの／VRChat に合わせる／音声コマンド／OSC コマンド／基準の位置／台本の送り出し／ほかの OSC アプリへ送る。詳細は [VRChat OSC連携](../plugin/plugin_vrchat_osc.md)。
 
 | ページ | 要点 |
 |:--|:--|
@@ -394,16 +396,16 @@ Bouyomi / Browser / CaptionShare / ClipBoard / ClusterTransfer / ClusterTrigger 
 | 送るもの | チャットボックスへ送る字幕（話した言葉・訳 1〜4）、確定だけ送る など |
 | VRChat に合わせる | ミュート・ジェスチャー連動など |
 | 音声コマンド | 用意された「やること」（写真・カメラ・身長・アバター・歩く…）を言葉で動かす表。列：使う／やること／きっかけの言葉／値／当て方／基準（そのままの値／原点からの差）。行ボタン：説明／値を作る／ためす。**原点（カメラの位置、X・Y・Z・向きの個別欄、いま届いている値、いまの値を入れる）もこのページ**。「ためす」は編集中の原点で動かす。「最後に動かした結果」を表示 |
-| OSC コマンド | 起動フレーズが字幕に出たら任意の OSC アドレスへ値を送る表（`Plugin_VRChat_OSC_rule.config`、v2.3 の Option タブ「ルール」と同じファイル・同じ書式）。列：使う／当て方（そっくり同じ・含まれる・正規表現）／判定する字幕（話した言葉・訳 1〜4）／起動フレーズ／OSC アドレス／送る値／話した人／API タグ + ためす |
-| シナリオロール | 台本を F1 で 1 行ずつ送る。続けて送るときの行間 |
-| YNC Msg | `/YNC/Text/(言語)/[Int または String]` で他の OSC 受け手へ字幕を流す |
+| OSC コマンド | 起動フレーズが字幕に出たら任意の OSC アドレスへ値を送る表（`Plugin_VRChat_OSC_rule.config`、v2.3 の Option タブ「ルール」と同じファイル・同じ書式）。列：使う／当て方（そっくり同じ・含まれる・正規表現）／どの字幕で（話した言葉・訳 1〜4）／起動フレーズ／OSC アドレス／送る値／話した人／外部から呼ぶ名前 + ためす |
+| 台本の送り出し | 台本を F1 で 1 行ずつ送る。次の行を送るまでの時間 |
+| ほかの OSC アプリへ送る | `/YNC/Text/(言語)/[Int または String]` で他の OSC 受け手へ字幕を流す |
 
 **注意**
 
-* beta 24 より前の画面では OSC コマンドの表が誤って「言い換え」と表示されていた。消すと自作の OSC コマンドを失う。判定する字幕が「原文」「訳文」の行はそれぞれ「話した言葉」「訳 1」として動く。
-* 判定する字幕はファイル上 `1:母国語(Native)` の綴りで保存される（最古の「0」〜「4」の綴りも読める）。
+* beta 24 より前の画面では OSC コマンドの表が誤って「言い換え」と表示されていた。消すと自作の OSC コマンドを失う。「どの字幕で」が「原文」「訳文」の行はそれぞれ「話した言葉」「訳 1」として動く。
+* 「どの字幕で」はファイル上 `1:母国語(Native)` の綴りで保存される（最古の「0」〜「4」の綴りも読める）。
 * 正規表現は行ごとに 1 回だけ組み立て、照合の期限は 100ms。壊れた式はその行だけ止めてログに出す。
-* API タグ付きの行は `/api/command?target=Plugin_VRChat_OSC&command=exec&tag=(タグ)` で呼べる。
+* 外部から呼ぶ名前付きの行は `/api/command?target=Plugin_VRChat_OSC&command=exec&tag=(タグ)` で呼べる。
 
 ---
 
@@ -505,7 +507,7 @@ DataGridView (`ReplaceWordsRecogList`):
 **Purpose**: Regex-based text transformation
 
 !!! note "v3.0 の画面は下の表（旧 WinForms 画面の部品名）と違います"
-    v3.0 では表にセクション・並べ替え・絞り込みがあり（v3.0.11）、v3.0.16 からセクションを操作パネルの「ライブ設定」でオン・オフできます。項目名は [正規表現](../plugin/plugin_regexp.md) を正としてください。
+    v3.0 では表にセクション・並べ替え・絞り込みがあり（v3.0.11）、v3.0.16 からセクションを運用の「ライブ設定」でオン・オフできます。項目名は [正規表現](../plugin/plugin_regexp.md) を正としてください。
 
 #### ConfigWindow構造: 3つのGroupBox
 
@@ -560,13 +562,13 @@ DataGridView (`dgv_Sound`) でホットキー設定:
 | 列名 | 種類 | 選択肢/説明 |
 |------|------|-------------|
 | モード(S_Patern) | ComboBox | 完全/一部/消去時/無効 |
-| 判定対象言語(JudgeTarget) | ComboBox | 判定対象 |
-| 起動キーワード(S_Keyword) | TextBox | トリガー文字列 |
+| どの字幕で(JudgeTarget) | ComboBox | どの字幕で |
+| 起動フレーズ(S_Keyword) | TextBox | トリガー文字列 |
 | 送信キー(SendKey) | TextBox | 送信するキー |
-| 文字差し替え(S_ReplaceWord) | CheckBox | 置換有効 |
-| 読み上げ文字(S_TalkWord) | TextBox | 置換後テキスト |
-| 後処理(S_Post) | CheckBox | 後処理フラグ |
-| TTS無効化(s_NoSpeak) | CheckBox | 読み上げスキップ |
+| 字幕を置き換える(S_ReplaceWord) | CheckBox | 置換有効 |
+| 置き換えたあとの文(S_TalkWord) | TextBox | 置換後テキスト |
+| 翻訳のあとで動かす(S_Post) | CheckBox | 後処理フラグ |
+| 読み上げない(s_NoSpeak) | CheckBox | 読み上げスキップ |
 | 対象者名(TargetName) | TextBox | ユーザー指定 |
 
 **CSV操作パネル**:
@@ -628,7 +630,7 @@ DataGridView (`dgv_Sound`) でホットキー設定:
 | GUI要素 | 種類 | 説明 |
 |---------|------|------|
 | 画像生成有効 | CheckBox (`MakePicture`) | 機能ON/OFF |
-| 起動ワード | TextBox (`MakePictureWord`) | トリガー文字列 |
+| 起動フレーズ | TextBox (`MakePictureWord`) | トリガー文字列 |
 | 画像サイズ | ComboBox (`GPT3PictureSize`) | 256x256～1024x1792 |
 | クリアタイミング | RadioButton | 消さない/時間経過で消す |
 | 表示時間(秒) | TextBox (`RemainTimer`) | 表示秒数 |
@@ -640,12 +642,12 @@ DataGridView (`dgv_Sound`) でホットキー設定:
 | GUI要素 | 種類 | 説明 |
 |---------|------|------|
 | 問い合わせに応じる | CheckBox (`responseQuery`) | 応答機能ON |
-| 起動キーワード | TextBox (Multiline, `AITriggerKeyword`) | 反応ワード |
+| 起動フレーズ | TextBox (Multiline, `AITriggerKeyword`) | 反応ワード |
 | AI役割プロンプト | TextBox (Multiline, `AIRolePrompt`) | キャラクター設定 |
 | 優先指示構文 | TextBox (Multiline, `AIRolePromptHighPriority`) | 強制指示 |
 | AI名前 | TextBox (`AIUserName`) | 表示名 |
 | VRM_AIに出力 | CheckBox (`outputToVRMAI`) | VRM連携 |
-| VRM_AI通信先 | TextBox (`VRMAI_Port`) | 例: 127.0.0.1:5000 |
+| 送り先 (VRM_AI) | TextBox (`VRMAI_Port`) | 例: 127.0.0.1:5000 |
 | 表情をOSC送信 | CheckBox (`useVMC`) | 表情同期 |
 | 過去の問い合わせを記憶 | CheckBox (`useHistoryData`) | 会話履歴保持 |
 
@@ -688,7 +690,7 @@ DataGridView (`DicFix`) でHTTPルール管理:
 |------|------|------|
 | 有効(Enabled) | CheckBox | ルール有効化 |
 | モード(Mode) | ComboBox | 完全/一部 |
-| 判定対象(Target) | ComboBox | 母国語/翻訳1～4 |
+| どの字幕で(Target) | ComboBox | 母国語/翻訳1～4 |
 | 起動フレーズ(Phrase) | TextBox | トリガー文字列 |
 | コールURL | TextBox | リクエストURL |
 | 対象者(TargetName) | TextBox | ユーザー指定 |

@@ -1,11 +1,12 @@
+# YouTube タイムコード生成 { #top }
+
 <!-- version-banner -->
-!!! info ""
-    ゆかコネNEO **v3.0** のドキュメントです。v2.3 をお使いの方は [v2.3 版のこのページ](../../v2.3/plugin/plugin_youtubetimecode.md) を、違いを知りたい方は [v2.3 から v3.0 への移行](../../mig/mig_neo_v3.0.md) をご覧ください。
+<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/plugin/plugin_youtubetimecode.md)</p>
+
+## このプラグインで出来ること
 
 !!! Info "前提条件"
     * 特になし
-
-## このプラグインで出来ること
 
 * YouTube Liveの目次につけるデータを作成できます
 

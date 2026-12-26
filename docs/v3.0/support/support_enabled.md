@@ -1,8 +1,7 @@
 # 支援状態をソフトウェアに登録する方法
 
 <!-- version-banner -->
-!!! info ""
-    ゆかコネNEO **v3.0** のドキュメントです。v2.3 をお使いの方は [v2.3 版のこのページ](../../v2.3/support/support_enabled.md) を、違いを知りたい方は [v2.3 から v3.0 への移行](../../mig/mig_neo_v3.0.md) をご覧ください。
+<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/support/support_enabled.md)</p>
 
 ソフトウェアに支援したことを登録すると、支援者向けの動作モードに切り替わります。
 
@@ -35,5 +34,4 @@
 |Microsoft翻訳サービス|Microsoft社の翻訳システム。翻訳処理が早い。|
 |DeepL API 翻訳サービス|DeepL社の翻訳システム。翻訳精度が良いと人気。|
 |Amazon翻訳サービス|Amazon社の翻訳システム。|
-|IBM翻訳サービス|IBM社の翻訳システム。|
 |NAVER Papago翻訳|NAVER社の翻訳システム。韓国語に強い|

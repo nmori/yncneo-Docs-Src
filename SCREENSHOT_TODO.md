@@ -32,16 +32,38 @@ v3.0 のページに残っていた v2.3 の画面はほぼすべて差し替え
 
 | ページ | 必要な画像 | 撮れなかった理由・メモ |
 |:--|:--|:--|
-| v3.0/startup/startup_layout.md | 「ショート」（動きを控えめにする オン／オフ） | プレビューが緑の背景に英訳だけの表示になり、正しく撮れたか判断できなかった |
-| v3.0/startup/startup_layout.md | カウンター連動テンプレートの数えている途中 | プレビューの入力では数が増えない。待機中の画面で代用 |
 | v3.0/startup/startup_layout.md | アバター系テンプレートに話者画像を置いた状態 | 話者画像が無い状態（人の形の絵）で代用 |
 | v3.0/plugin/plugin_setlistplayer.md | 曲の編集の映像プレビュー | 撮影方法の都合で黒く写る |
-| v3.0/plugin/enabled.md | プラグイン設定ツール（YNCNEO_Config.exe） | 別のツール |
 | v3.0/startup/startup_layout.md | わんコメテンプレートの表示例（2022 年撮影） | わんコメ側の画面 |
-| v3.0/qa/network.md | いまの状態の「送り先」の行と ⓘ の一覧／「このパソコンの中だけで動かす」ボタンと 3 択 | v3.2.3 の画面。配布後に撮る |
-| v3.0/cs/cs_startup.md | 目的カード「自分の言葉の字幕だけ出したい（翻訳しない）」／手順 2 の「このパソコンの中だけで認識する」と翻訳の 4 択 | v3.2.3 の画面。配布後に撮る（cs_startup_wizard1 も撮り直し） |
-| v3.0/startup/startup_layout.md | リリックモーションの「見せ方」（#lyric-motion） | v3.2.3 の画面。配布後に撮る |
-| v3.0/plugin/plugin_dicord.md | 「追加で受け取る」→「Discord音声（試験実装）」（#voice-receive） | v3.2.3 の画面。配布後に撮る |
+| v3.0/startup/startup_layout.md | 「ショート」（動きを控えめにする オン／オフ） | 違いは動きなので、静止画では伝わらない。動画なら可 |
+| v3.0/startup/startup_layout.md | カウンター連動テンプレートの数えている途中 | 文は届いたが数が増えなかった（テンプレートを単独で開くと「数える言葉」が入らない）。待機中の画面で代用 |
+| v3.0/cs/cs_colab_discord_voice.md | 「4. 字幕を出すチャンネルを選ぶ」で 🔊 を選んだところ | 本物の Bot とサーバーが要る |
+| v3.0/cs/cs_import_obs.md | タイルを OBS へドラッグしているところ | マウスの操作中の画面なので手で撮る |
 
 **公開していない画面**（設定フォルダの場所＝ユーザー名が入る、または撮影環境の情報が写るため）:
 MIDI 入力「割り当て」、OBS 連携 WSv4「シーン切り替え」、Python 連携、わんコメ連携「わんコメから受信」、更新通知。
+
+## 2026-12-26 の撮り直し（v3.2.37 の Debug ビルド）
+
+* EXE 一式を別のフォルダへコピーし、`/config=<空のフォルダ>\` を付けて起動した。設定（user.config）は EXE の場所ごとに分かれるので、普段の設定や API キーは読まれない
+* ただし `%APPDATA%\YukarinetteConnector` の `Template`・`Recognition`・`Backup` は共用で、起動すると**自分のプリセットの CSS も書き換わる**。先に控えを取り、終わったら戻すこと
+* 窓は `PrintWindow`、画面の切り替えは DevProbe と UI Automation。プラグインの設定は PluginSettingsProbe
+* 版は 3.2.37。ボタンなどの文が「このパソコン」から「このPC」に変わっている
+* わかばモードは、分離したコピーでオフライン翻訳の利用条件に同意して撮った（マイクはミュート）
+* `Recognition/dictionary_words.json` とレジストリ `YukarinetteConnectorNeo\TransServer` のポートも書き換わるので、一緒に控えて戻す
+
+## 2026-12-26 の撮り直し 2 回目（v3.2.38 の Debug ビルド）
+
+* 手順は上と同じ。リモート接続が切れている間は `PrintWindow` で本体を撮れない。つないだ状態で撮る
+* 「テンプレートの見た目に戻す」などを押すと復元ポイントが `Backup` に増える。撮影後に、控えに無い分だけ消す
+* 字幕デザインの文字が小さく写るときは、先に「テンプレートの見た目に戻す」を押す
+
+**まだ v3.2.37 以前の画面のもの**
+
+| 画像 | 理由 |
+|:--|:--|
+| support_enabled1 | 有効なプロモーションコードが要る（無いと警告が写る） |
+| ts_plugins_v3 | 「翻訳・発話連携」を入れた状態で撮る |
+| startup_asr_offline | オフライン認識の窓は、マイクを使うため撮らなかった |
+| plugin_enabled_p2 | 別のツール（プラグイン設定ツール）の画面 |
+| プラグインの一部（viewextend_emphasis・pcfont、regexp_live、regexp_color_p4、playsound_1、playvoice の一部、vrchat_osc_value、commander、dictionary_sections、dynamickeeptime_graph、setlistplayer、replacefwords、mtgcard_2） | 見本のデータや接続が要る |

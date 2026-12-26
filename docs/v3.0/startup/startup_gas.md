@@ -1,6 +1,9 @@
+# GASの設定 { #top }
+
 <!-- version-banner -->
-!!! info ""
-    ゆかコネNEO **v3.0** のドキュメントです。v2.3 をお使いの方は [v2.3 版のこのページ](../../v2.3/startup/startup_gas.md) を、違いを知りたい方は [v2.3 から v3.0 への移行](../../mig/mig_neo_v3.0.md) をご覧ください。
+<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/startup/startup_gas.md)</p>
+
+## GASとは
 
 !!! Info "前提条件"
     * GASを使った翻訳は Version 1.9592 から対応しています
@@ -9,8 +12,6 @@
 !!! info "謝辞"
     * [@satto_sann(株式会社ZOZO) 様](https://qiita.com/satto_sann)の技術記事を参照しています。ありがとうございます。
 
-
-## GASとは
 
 * Googleの機能で、自作プログラムを動かすことができる機能です。
 * 翻訳結果を加工するなど、個人で機能を拡張することができます。
@@ -78,7 +79,7 @@
 
 ### 2. アドレスの設定をする
 
-* ゆかコネNEOの上のタブ **音声と翻訳** → **APIキーの設定** をひらきます。
+* ゆかコネNEOの上のタブ **設定** → **モデルとAPIキー** をひらきます。
 　　　![新しいプロジェクト](images/plugin_gas_p11.png)
 
 * **自分のAPIキーを使う** の **Google Apps Script** を押して開き、**URL** 欄にURLをいれます。

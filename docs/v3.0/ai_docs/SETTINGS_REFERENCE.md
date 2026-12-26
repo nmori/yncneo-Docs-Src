@@ -2,7 +2,7 @@
 
 <!-- version-banner -->
 !!! info ""
-    ゆかコネNEO **v3.0** のドキュメントです。v2.3 をお使いの方は [v2.3 版のこのページ](../../v2.3/ai_docs/SETTINGS_REFERENCE.md) を、違いを知りたい方は [v2.3 から v3.0 への移行](../../mig/mig_neo_v3.0.md) をご覧ください。
+    ゆかコネNEO **v3**（3.0〜3.2）のドキュメントです。v2.3 をお使いの方は [v2.3 版のこのページ](../../v2.3/ai_docs/SETTINGS_REFERENCE.md) を、違いを知りたい方は [v2.3 から v3.0 への移行](../../mig/mig_neo_v3.0.md) をご覧ください。
 
 
 > ゆかコネNEOの設定項目のリファレンスです。
@@ -24,7 +24,7 @@
     v3.0 は初回起動で、会社フォルダ（`%LOCALAPPDATA%\YNC_Neo`）の兄弟フォルダから
     いちばん新しい `user.config` を自分の保存先へコピーします。
     ただし**値をそのまま運ぶだけ**なので、意味が変わった項目の変換は
-    「設定保存・復元」→「v2.3設定を移行」が担当します。
+    「設定」→「保存と復元」→「v2.3設定を移行」が担当します。
 
     * 自分の `user.config` が既にあるときは上書きしません
     * 1 度取り込むと会社フォルダに `.net10-settings-imported` を置き、二度と走りません
@@ -152,11 +152,11 @@ ID はアプリの一覧に対応する番号です。`engine` 列は `/api/setT
 
 | 設定 | 型 | デフォルト | 説明 |
 |-----|---|---------|------|
-| `EnableTranslationCache` | bool | false | 翻訳キャッシュ有効 |
+| `EnableTranslationCache` | bool | false | 一度訳した文を覚えて使い回す |
 | `EnableTranslationCacheConstant` | bool | false | 定型句キャッシュ |
-| `isSavingUseAPI` | bool | true | 翻訳を節約（発話途中の翻訳間隔を伸ばす） |
-| `isSavingUseAPI_MAX` | bool | true | 効果を最大化（発話途中で翻訳しない） |
-| `isAsyncUseAPI` | bool | true | 翻訳を並行処理（PCによっては速くなります） |
+| `isSavingUseAPI` | bool | true | 「話している途中の翻訳」の 3 択の片方。false = こまめに訳す / true = 間隔をあけて |
+| `isSavingUseAPI_MAX` | bool | true | true = 話し終えてから（途中では訳さない） |
+| `isAsyncUseAPI` | bool | true | 翻訳 1～4 を同時に訳す |
 | `TransCharCount` | int | 0 | 翻訳済み文字数 |
 | `TransCountMonth` | int | 0 | 今月の翻訳回数 |
 | `TransCount` | int | 0 | セッション翻訳回数 |
@@ -266,7 +266,7 @@ ID はアプリの一覧に対応する番号です。`engine` 列は `/api/setT
 | `UseYukane` | bool | false | ゆーかねすぴれこを有効化 |
 | `UseParapper` | bool | false | Parapper（音声認識）を有効化 |
 | `UseWinVoice` | bool | false | Windows11音声認識を有効化 |
-| `UseJoinSubUtterance` | bool | false | 認識結果が細分化されるのを抑制します（UDトーク） |
+| `UseJoinSubUtterance` | bool | false | 細切れの字幕を 1 つにまとめる（UDトーク） |
 | `isNewRecognitionPrg` | bool | false | 新バージョンの音声認識画面を使う |
 | `UseYukarinetteExtend` | bool | false | ゆかりねっと拡張モード |
 | `UseWebRecogExtend` | bool | false | Web認識拡張を有効化 |
@@ -457,19 +457,19 @@ ID はアプリの一覧に対応する番号です。`engine` 列は `/api/setT
 | `YukaneBatPath` | string | "" | ゆーかねすぴれこ起動バッチの場所 |
 | `BackupMode` | bool | true | バックアップ機能を有効にする |
 | `BackupDir` | string | "" | バックアップの保存先 |
-| `dynamicPortMode` | bool | true | 使える通信ポートを自動で選びます |
-| `APIEnableWebHost` | string | "" | Web許可ホスト（改行区切り・前方一致） |
-| `isIPAddressFullOpen` | bool | false | すべてのIPアドレスを有効にする（管理者起動が必要） |
+| `dynamicPortMode` | bool | true | 使えないポートを自動で変える |
+| `APIEnableWebHost` | string | "" | 接続を許可する Web サイト（改行区切り・前方一致） |
+| `isIPAddressFullOpen` | bool | false | ほかの PC やスマホからの接続を受け付ける（管理者起動が必要） |
 | `isUseOneSocket` | bool | false | 同時通信量を節約する |
-| `NICIPAddress` | string | "" | 使うネットワークの指定 |
+| `NICIPAddress` | string | "" | 使うネットワーク |
 | `isDarkMode` | bool | true | ダークモードにする |
 | `BackgroundColor_Frame` | string | "#F0B400" | フレームカラー |
 | `isStopFlash` | bool | false | UIの点滅効果を止める |
 | `isNotAppMode` | bool | false | ウィンドウフレームを表示する |
 | `isAdminLevel` | bool | false | 管理者として実行（ブラウザ等の起動） |
 | `isWaitClearing` | bool | false | 次の字幕が来ても保持時間経過まで表示切り替えを待つ |
-| `CanInvertTranslation` | bool | false | 他国語で話したときは母国語に逆翻訳する |
-| `CustomStyleSheet` | string | (既定のCSS) | 追加設定（スタイルシート） |
+| `CanInvertTranslation` | bool | false | 外国語で話したら、母国語に訳す |
+| `CustomStyleSheet` | string | (既定のCSS) | 見た目をCSSで追加 |
 | `use_Function_AI` | string | - | プラグインで使うAIの種類 |
 | `Gemini_MODEL` | string | "3.5 Flash Lite" | Geminiのモデル。選択肢は `2.5 Flash` / `2.5 Flash Lite` / `2.5 Pro` / `3.1 Pro` / `3.1 Flash Lite` / `3.5 Flash` / `3.5 Flash Lite` / `3.6 Flash` / `3.7 Flash` / `3.8 Flash`。廃止済みの値（`2.0 Flash` / `2.0 Flash Lite` / `3.1 Flash` / `3.6 Flash Lite`）や未知の値は起動時に自動で読み替えられる |
 | `claude_MODEL` | string | - | Claudeのモデル |

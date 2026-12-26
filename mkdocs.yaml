@@ -5,7 +5,6 @@ copyright: Copyright &copy; 2020 -  N,Mori/*nao*
 theme:
   name: material
   language: ja
-  locale: ja
   separator: '[\s\-\.]+'
   logo: images/logo.png
   favicon: images/favicon.png
@@ -232,6 +231,16 @@ plugins:
 #      min_length: 50
 #      max_length: 160
 
+# わざとメニューに載せていないページ (公開はされ、検索と直リンクからは開ける)。
+# ここに無いページがビルドのログに出たら、nav への載せ忘れ。
+not_in_nav: |
+  /v2.3/guide/setup_test.md
+  /v2.3/plugin/plugin_MoviePickup.md
+  /v2.3/plugin/plugin_captioner.md
+  /v3.0/guide/setup_test.md
+  /v3.0/plugin/plugin_MoviePickup.md
+  /v3.0/plugin/plugin_captioner.md
+
 nav:
     - ゆかコネ▼:
       - TOP: 'index.md'
@@ -248,10 +257,10 @@ nav:
     - v3.0 ドキュメント▼:
       - このバージョンについて: 'v3.0/index.md'
       - カンタンな使い方:
-        - 使い方ガイド:
-          - ゆかコネでできること: 'v3.0/guide/start.md'
-          - 5分クイックスタート: 'v3.0/guide/quickstart.md'
-        - はじめての設定: 'v3.0/cs/cs_startup.md'
+        - はじめての字幕を出す: 'v3.0/guide/quickstart.md'
+        - わかばモード 🔰: 'v3.0/guide/wakaba.md'
+        - 次にやりたいことを選ぶ: 'v3.0/guide/start.md'
+        - はじめての設定で迷ったら: 'v3.0/cs/cs_startup.md'
         - 英語字幕を出す方法:
           - 無料で英語翻訳を出す: 'v3.0/cs/cs_en.md'
           - 支援版で高品質翻訳: 'v3.0/cs/cs_en_sp.md'
@@ -363,6 +372,7 @@ nav:
           - 字幕共有: 'v3.0/plugin/plugin_captionshare.md'
           - Node.jsアプリ連携: 'v3.0/plugin/plugin_nodehost.md'
           - Python連携: 'v3.0/plugin/plugin_pythonunit.md'
+          - 声でコマンド: 'v3.0/plugin/plugin_commander.md'
           - カウンター・トリガー: 'v3.0/plugin/plugin_countertrigger.md'
           - MCP サーバー: 'v3.0/plugin/plugin_mcpserver.md'
         - つかいやすさ向上:
@@ -375,12 +385,13 @@ nav:
         - 本体内蔵API: 'v3.0/tech/tech_api_neo.md'
         - プラグイン系API: 'v3.0/tech/tech_api_plugin.md'
         - Node.jsアプリの配り方: 'v3.0/tech/tech_node_app.md'
+        - 技術者向けのトラブルシュート: 'v3.0/tech/tech_troubleshooting.md'
       - 困ったときは:
+        - 字幕が出ない・困ったとき: 'v3.0/qa/troubleshooting.md'
         - よくある質問: 'v3.0/qa/faq.md'
         - ヘルプが欲しいとき: 'v3.0/qa/before_help.md'
         - 再インストール: 'v3.0/qa/reinstall.md'
         - 不具合を発見した時: 'v3.0/qa/report.md'
-        - こんなときは: 'v3.0/qa/troubleshooting.md'
         - わんコメ連携できない時: 'v3.0/qa/ts_onecomme.md'
         - 外部と通信をしたくない場合: 'v3.0/qa/network.md'
       - AIエージェント向け:

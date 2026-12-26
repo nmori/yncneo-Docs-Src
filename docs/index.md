@@ -1,84 +1,89 @@
 # さぁ、言葉のその先へ！
 
-![ゆかコネ - リアルタイム字幕・翻訳・連携ツール](images/title02.png)
-
-**ゆかコネは声を字幕にして、多言語に翻訳できる配信支援ツール。**  
-難しい設定は必要なく、声を話すだけでリアルタイムに字幕にできます！
+**ふだんどおり話すだけ。あなたの声が字幕になり、海外の人にも届きます。**  
+無料で使えて、日本語の字幕だけでも、4 か国語まで訳しても OK。
 
 <div class="concept-video">
   <video src="videos/top_concept.mp4" autoplay muted loop playsinline preload="auto" aria-label="ゆかコネのコンセプト動画"></video>
 </div>
 
-## あなたは何をしたいですか？
+[ダウンロードする（無料）](download.md){ .md-button .md-button--primary }
+[はじめての字幕を出す](v3.0/guide/quickstart.md){ .md-button }
+
+<figure class="guide-figure"><img src="images/guide/flow.svg" alt="① 話す → ② 文字になる → ③ 訳が付く → ④ 配信画面に出る。あなたがするのは ① だけ"></figure>
+
+<div class="voice-box">
+  <p>「自分で英語で表現するのが難しい時でもスムーズにコミュニケーションがとれるようになり、とても便利です。」</p>
+  <p class="voice-from">はるちゃんねるさん（<a href="usecase/">利用者の声</a>より）</p>
+</div>
+
+## どんな場面で使いたい？
+
+<figure class="guide-figure"><img src="images/guide/scenes.svg" alt="配信、VRChat、Discord、会議や動画の記録で使ったときの完成イメージ"><figcaption>使ったときのイメージ図です</figcaption></figure>
 
 <div class="purpose-grid">
   <a href="v3.0/cs/cs_en/" class="purpose-card">
     <div class="purpose-icon">🌍</div>
-    <h3>配信で翻訳字幕を出してみる</h3>
-    <p>5分で英語字幕付き配信を始められます</p>
+    <h3>海外の人にも伝えたい</h3>
+    <p>話した言葉に、英語などの訳を添えて配信へ</p>
+  </a>
+  <a href="v3.0/guide/wakaba/" class="purpose-card">
+    <div class="purpose-icon">📝</div>
+    <h3>まず日本語の字幕だけ</h3>
+    <p>音を出せない人、聞き取りにくい人にも届く</p>
   </a>
   <a href="v3.0/cs/cs_vrchat/" class="purpose-card">
     <div class="purpose-icon">🎮</div>
-    <h3>VRChatで会話をサポート</h3>
-    <p>VRChatのチャットに自分の声を表示</p>
+    <h3>VRChat で話したい</h3>
+    <p>声が、そのまま頭の上のふきだしに</p>
   </a>
   <a href="v3.0/cs/cs_onecomme/" class="purpose-card">
     <div class="purpose-icon">💬</div>
-    <h3>配信のコメント管理</h3>
-    <p>わんコメと連携して翻訳表示</p>
-  </a>
-  <a href="v3.0/cs/cs_startup/" class="purpose-card">
-    <div class="purpose-icon">📝</div>
-    <h3>日本語の字幕だけ出す</h3>
-    <p>翻訳せずに、話した言葉をそのまま字幕に。単語登録で聞き間違いも直せます</p>
+    <h3>外国語のコメントを読みたい</h3>
+    <p>わんコメのコメントに、日本語の訳を付ける</p>
   </a>
   <a href="v3.0/startup/startup_layout/#lyric-motion" class="purpose-card">
     <div class="purpose-icon">🎤</div>
-    <h3>歌枠で歌詞を出す</h3>
-    <p>リリックモーションで、歌詞を文字PVのように見せる</p>
+    <h3>歌枠で歌詞を見せたい</h3>
+    <p>歌詞が、文字 PV のように動く</p>
   </a>
-  <a href="v3.0/plugin/plugin_dicord/#voice-receive" class="purpose-card">
+  <a href="v3.0/cs/cs_colab_discord_voice/" class="purpose-card">
     <div class="purpose-icon">🎧</div>
-    <h3>Discord コラボで相手の声も字幕に</h3>
-    <p>通話の相手の声を、話した人ごとに字幕にする（試験実装）</p>
+    <h3>コラボ相手の声も字幕に</h3>
+    <p>Discord の通話を、話した人ごとに（お試し版）</p>
   </a>
-  <a href="v3.0/qa/network/" class="purpose-card">
+  <a href="safety/" class="purpose-card">
     <div class="purpose-icon">🔒</div>
-    <h3>ネットに声を出さない</h3>
-    <p>このパソコンの中だけで認識・翻訳する。選んだところとだけ通信します</p>
+    <h3>声をネットに出したくない</h3>
+    <p>あなたの PC の中だけで動かせます</p>
+  </a>
+  <a href="v3.0/qa/troubleshooting/" class="purpose-card">
+    <div class="purpose-icon">🩹</div>
+    <h3>字幕が出なくて困っている</h3>
+    <p>図をたどって、止まっている所を見つける</p>
   </a>
 </div>
 
-## 初めての方はここから
+## いちばん短い道のり
 
 <div class="step-guide">
   <div class="step-item">
-    <h3>ダウンロードして準備</h3>
-    <p>ダウンロードしてパソコンにいれればスタンバイ完了</p>
+    <h3>入れる</h3>
+    <p>ダウンロードして、画面のとおりに「次へ」。</p>
     <a href="download/" class="md-button">ダウンロードする</a>
   </div>
   <div class="step-item">
-    <h3>5分で試してみる</h3>
-    <p>話すだけで字幕が出る！基本的な使い方を体験</p>
-    <a href="v3.0/guide/quickstart/" class="md-button">5分クイックスタート</a>
+    <h3>話してみる</h3>
+    <p>ボタンを 1 つ押して「こんにちは」。自分の声が文字になる瞬間を見てください。</p>
+    <a href="v3.0/guide/quickstart/" class="md-button">はじめての字幕を出す</a>
   </div>
   <div class="step-item">
-    <h3>自分なりの使い方を見つける</h3>
-    <p>できることを知って、自分の配信スタイルに合わせる</p>
-    <a href="v3.0/guide/start/" class="md-button">使い方を探索する</a>
+    <h3>あなたらしくする</h3>
+    <p>色、文字、声。ここからは、好きな所だけで大丈夫です。</p>
+    <a href="v3.0/guide/start/" class="md-button">次にやりたいことを選ぶ</a>
   </div>
-</div>
-
-<div class="tips-box">
-  <h4>初めての方へのヒント</h4>
-  <ul>
-    <li>ゆかコネは完全に設定を理解しなくても使い始められます</li>
-    <li>まずは基本機能を試して、少しずつカスタマイズしていくのがおすすめ</li>
-    <li>うまく認識しないときは、マイク設定や環境を少し調整してみましょう</li>
-  </ul>
 </div>
 
 !!! Info "開発について"
-    * ゆかコネNEOは個人開発のアプリで、支援によって運用維持されています
-    * 完璧なツールではありませんが、皆さんの声を聞きながら改善を続けています
-    * ぜひ[FANBOX](https://nao.fanbox.cc/)で応援いただけると嬉しいです
+    ゆかコネNEOは個人開発のアプリで、皆さんの支援で続いています。
+    気に入ったら、[FANBOX](https://nao.fanbox.cc/)で応援いただけると嬉しいです。

@@ -1,8 +1,7 @@
 # VRChatで自分の声を字幕表示する方法
 
 <!-- version-banner -->
-!!! info ""
-    ゆかコネNEO **v3.0** のドキュメントです。v2.3 をお使いの方は [v2.3 版のこのページ](../../v2.3/cs/cs_vrchat.md) を、違いを知りたい方は [v2.3 から v3.0 への移行](../../mig/mig_neo_v3.0.md) をご覧ください。
+<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/cs/cs_vrchat.md)</p>
 
 
 <div class="tips-box">
@@ -44,7 +43,7 @@ VRChat連携を始める前に、以下のものが必要です：
 <div class="step-guide">
   <div class="step-item">
     <h3>プロフィールを設定する</h3>
-    <p>上のタブ <strong>音声と翻訳</strong> → <strong>話す言語と名前</strong> で、自分の名前と話す言語を設定します</p>
+    <p>上のタブ <strong>ホーム</strong> → <strong>マイプロフィール</strong> で、自分の名前と話す言語を設定します</p>
     <div class="annotated-image">
       <img src="../images/cs_vrchat_p4.png" alt="プロフィール設定画面">
     </div>
@@ -52,7 +51,7 @@ VRChat連携を始める前に、以下のものが必要です：
   
   <div class="step-item">
     <h3>音声認識方法を選ぶ</h3>
-    <p>上のタブ <strong>音声と翻訳</strong> → <strong>音声の入れ方</strong> で選びます。「ブラウザ音声認識(Chrome)」が最も簡単です。上の <strong>認識用画面を開く</strong> で認識の画面が開きます</p>
+    <p>上のタブ <strong>音声と翻訳</strong> → <strong>音声の入れ方</strong> で選びます。「ブラウザ音声認識(Chrome)」が最も簡単です。上の <strong>音声認識の画面を開く</strong> で認識の画面が開きます</p>
     <div class="annotated-image">
       <img src="../images/cs_vrchat_p5.png" alt="音声認識設定画面">
     </div>
@@ -111,7 +110,7 @@ VRChat連携を始める前に、以下のものが必要です：
     </div>
     <ol>
       <li>左の「OSC 接続」ページで「接続」をクリック</li>
-      <li>左の「送信する字幕」ページで「母国語を送る」「翻訳を送る」と、「送る翻訳」の「翻訳 1」をONにする</li>
+      <li>左の「送信する字幕」ページで「原文を送る」「翻訳を送る」と、「送る翻訳」の「翻訳 1」をONにする</li>
       <li>ゆかコネNEOで翻訳1の設定をする</li>
       <li>「OK」を押して設定を保存</li>
     </ol>
@@ -169,7 +168,7 @@ VRChat連携を始める前に、以下のものが必要です：
   <h4>VRChatに字幕が表示されない場合</h4>
   <ul>
     <li>VRChat側でOSC機能が有効になっているか確認</li>
-    <li>ゆかコネのOSCプラグイン設定の「送信する字幕」ページで「母国語を送る」「翻訳を送る」「翻訳 1」がONになっているか確認</li>
+    <li>ゆかコネのOSCプラグイン設定の「送信する字幕」ページで「原文を送る」「翻訳を送る」「翻訳 1」がONになっているか確認</li>
     <li>ゆかコネとVRChatは同じPC上で動作しているか確認</li>
     <li>VRChatを最新バージョンにアップデートしてみる</li>
   </ul>

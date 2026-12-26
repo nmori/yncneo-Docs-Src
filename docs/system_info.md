@@ -32,7 +32,6 @@
     　・Google cloud Platform
     　・Amazon Web Service
     　・DeepL Translator
-    　・IBM Cloud(Watson)
     　・NAVER Cloud platform
     　・Sakura internet
     　・OpenAI GPT
@@ -75,7 +74,6 @@
 * Youtube：[プライバシーに関する規約](https://www.youtube.com/t/terms)
 * NAVER Papago：[規約](https://www.ncloud.com/policy/terms/svc)
 * Amazon ：[規約](https://aws.amazon.com/jp/aup/)
-* IBM Watson:[規約](https://www.ibm.com/jp-ja/legal?lnk=flg-tous-jpja)
 * DeepL Pro:[規約](https://www.deepl.com/ja/pro-license/)
 * OpenAI:[規約](https://openai.com/policies/terms-of-use/)
 * Tencent:[規約](https://www.tencentcloud.com/document/product/1161/51200)

@@ -60,10 +60,6 @@
 * 帰属表示は必須ではない。
 * 機械翻訳であることを伝えることは推奨。
 
-### IBM Watson 翻訳
-
-* 明確な許可がない限りロゴは表示してはならない
-
 ### OpenAI GPT 翻訳
 
 * AIを利用したことやAIの役割を明記すること
@@ -84,7 +80,6 @@
 * Microsoft:[規約](https://www.microsoft.com/ja-jp/translator/business/attribution/)
 * DeepL Pro:[規約](https://www.deepl.com/ja/pro-license)
 * Amazon ：[規約](https://docs.aws.amazon.com/ja_jp/translate/latest/dg/what-is-limits.html)
-* IBM Watson:[規約](https://www.ibm.com/jp-ja/legal?lnk=flg-tous-jpja)
 * NAVER Papago：[規約](https://guide.ncloud-docs.com/docs/ja/naveropenapiv3-translation-copyright)
 * OpenAI:[規約](https://openai.com/policies/terms-of-use/)
 * Tencent:[規約](https://www.tencentcloud.com/document/product/1161/51200)

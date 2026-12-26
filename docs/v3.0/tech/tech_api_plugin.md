@@ -1,8 +1,7 @@
 # プラグイン系APIについて
 
 <!-- version-banner -->
-!!! info ""
-    ゆかコネNEO **v3.0** のドキュメントです。v2.3 をお使いの方は [v2.3 版のこのページ](../../v2.3/tech/tech_api_plugin.md) を、違いを知りたい方は [v2.3 から v3.0 への移行](../../mig/mig_neo_v3.0.md) をご覧ください。
+<p class="ver-note" markdown>v3 のページです。v2.3 の方は[こちら](../../v2.3/tech/tech_api_plugin.md)</p>
 
 
 !!! Info "内容について"
@@ -74,27 +73,27 @@ http://localhost:11900/api/command?target=<プラグイン識別名>&command=<�
 |Plugin_PlayVoice|``set``|engine ほか|読み上げのパラメータを変える|
 |Plugin_PlayVoice|``stop``|—|読み上げを止める|
 |Plugin_PlayVoice|``device``|—|使える音声の一覧を取得する|
-|Plugin_PlayVoice|``exec``|tag|APIタグに登録したパラメータへ切り替える|
+|Plugin_PlayVoice|``exec``|tag|「外部から呼ぶ名前」に登録したパラメータへ切り替える|
 |Plugin_InputAssist|``prev`` ``next`` ``send`` ``sendnext``|—|入力支援の行を移動・送信する|
 |Plugin_Dictionary|``load``|type, file|辞書を臨時で差し替える|
 |Plugin_LyricAssist|``play`` ``pause`` ``stop`` ``load``|file|歌詞表示を操作する|
 |Plugin_OBS / Plugin_OBS5|``set``|text, source, sourceNo|OBSのテキストソースに文字を出す|
 |Plugin_OBS / Plugin_OBS5|``scene``|scene|OBSのシーンを切り替える|
 |Plugin_OBS / Plugin_OBS5|``startreplay`` ``stopreplay``|—|リプレイバッファを開始・停止する|
-|Plugin_VRChat_OSC|``exec``|tag|APIタグに登録したOSCを送る|
+|Plugin_VRChat_OSC|``exec``|tag|「外部から呼ぶ名前」に登録したOSCを送る|
 |Plugin_VRChat_OSC|``send``|address, message|任意のOSCアドレスへ送る|
 |Plugin_VRChat_OSC|``chat``|message|VRChatのChatboxへ送る|
 |Plugin_VRChat_OSC|``scenario``|action, text|シナリオロールを遠隔操作する|
 |Plugin_VCas|``send``|address, message|バーチャルキャストへOSCを送る|
 |Plugin_VMC|``send``|address, message|ばもきゃへOSCを送る|
 |Plugin_VMC|``send_face``|face, value|ばもきゃの表情を変える|
-|Plugin_NeosVR|``exec``|tag|APIタグに登録したメッセージを送る|
+|Plugin_NeosVR|``exec``|tag|「外部から呼ぶ名前」に登録したメッセージを送る|
 |Plugin_NeosVR|``send``|address, message|任意のメッセージを送る|
-|Plugin_VtubeStudio|``exec``|tag|APIタグに登録したキーバインドを発火する|
+|Plugin_VtubeStudio|``exec``|tag|「外部から呼ぶ名前」に登録したキーバインドを発火する|
 |Plugin_VtubeStudio|``call``|tag|キーバインド名を直接指定して発火する|
-|Plugin_HTTPCall|``exec``|tag|APIタグに登録したHTTP呼び出しを送る|
-|Plugin_WSCall|``exec``|tag|APIタグに登録したWebSocket呼び出しを送る|
-|Plugin_ClusterTrigger|``exec``|tag|APIタグに登録したウェブトリガーを発火する|
+|Plugin_HTTPCall|``exec``|tag|「外部から呼ぶ名前」に登録したHTTP呼び出しを送る|
+|Plugin_WSCall|``exec``|tag|「外部から呼ぶ名前」に登録したWebSocket呼び出しを送る|
+|Plugin_ClusterTrigger|``exec``|tag|「外部から呼ぶ名前」に登録したウェブトリガーを発火する|
 |Plugin_Discord|``exec``|text|Discordのテキストチャンネルへ送る|
 |Plugin_Discord|``sendvoice``|filename|Discordのボイスチャンネルで音声を再生する|
 |Plugin_DiscordWebHook|``exec``|text, ID, talkername|Webhookへ投稿する|
@@ -203,9 +202,9 @@ http://localhost:11900/api/command?target=<プラグイン識別名>&command=<�
         http://localhost:11900/api/command?target=Plugin_PlayVoice&command=speech&Engine=さとうささら%2FCeVIO_64&Text=Hello
     ```
 
-### APIタグでパラメータを切り替える
+### 外部から呼ぶ名前でパラメータを切り替える
 
-* 読み上げプラグインの設定に登録した「APIタグ」を指定して、音源や読み上げパラメータをまとめて切り替えます。
+* 読み上げプラグインの設定に登録した「外部から呼ぶ名前」を指定して、音源や読み上げパラメータをまとめて切り替えます。
 
 === "実行"
     ```js
@@ -219,12 +218,12 @@ http://localhost:11900/api/command?target=<プラグイン識別名>&command=<�
 !!! Tech "使用条件"
     * 翻訳/発話連携サーバプラグインをONにしていること
     * 翻訳１の翻訳エンジンを選定していること（これが使われます）
-    * 送信先ポートはレジストリから取得します（前述の ``TransServer`` サブキー）
+    * 送り先ポートはレジストリから取得します（前述の ``TransServer`` サブキー）
     * プラグイン v2.3以上
 
 !!! Info "他のパソコンから使う場合"
     * 既定では同じパソコンの中からしか接続できません。
-    * ほかの端末から使うには、「ネットワークの設定」画面の「すべてのIPアドレスを有効にする」をONにし、**さらにゆかコネNEOを管理者として起動**する必要があります。管理者権限がないと ``127.0.0.1`` のみでの待ち受けに戻ります。
+    * ほかの端末から使うには、「設定」→「詳細設定」のネットワークの欄の「ほかの PC やスマホからの接続を受け付ける」をONにし、**さらにゆかコネNEOを管理者として起動**する必要があります。管理者権限がないと ``127.0.0.1`` のみでの待ち受けに戻ります。
 
 ### プラグイン通信
 
@@ -986,7 +985,7 @@ http://localhost:11900/api/command?target=<プラグイン識別名>&command=<�
     ```
 
 * VRChatのChatboxには送信間隔と文字数の制限があるため、順番待ちの調整が入ります。長い文は分割して送られます。
-* プラグイン設定の「効果音を鳴らさない」「自動送信しない」に従います。
+* プラグイン設定の「効果音を鳴らさない」「入力欄に入れるだけにする（送信は自分で押す）」に従います。
 
 ### シナリオロールの遠隔操作
 
@@ -1081,7 +1080,7 @@ http://localhost:11900/api/command?target=<プラグイン識別名>&command=<�
 
 * 送付方式：HTTP(GET)
 
-=== "APIタグで発火"
+=== "外部から呼ぶ名前で発火"
     * 送信タグ名 ``CALL`` を送りたい場合
     ```js
         http://localhost:11900/api/command?target=Plugin_NeosVR&command=exec&tag=CALL
@@ -1146,8 +1145,8 @@ http://localhost:11900/api/command?target=<プラグイン識別名>&command=<�
 
 * 送付方式：HTTP(GET)
 
-=== "APIタグで発火"
-    * プラグイン設定に登録したAPIタグ ``CALL`` を発火する場合
+=== "外部から呼ぶ名前で発火"
+    * プラグイン設定に登録した外部から呼ぶ名前 ``CALL`` を発火する場合
     ```js
         http://localhost:11900/api/command?target=Plugin_VtubeStudio&command=exec&tag=CALL
     ```
@@ -1157,7 +1156,7 @@ http://localhost:11900/api/command?target=<プラグイン識別名>&command=<�
         http://localhost:11900/api/command?target=Plugin_VtubeStudio&command=call&tag=手をふる
     ```
 
-* ``exec`` はプラグインに登録したルール（APIタグ）を経由します。``call`` はルールを経由せず、``tag`` の値をそのままキーバインド名として使います。
+* ``exec`` はプラグインに登録したルール（外部から呼ぶ名前）を経由します。``call`` はルールを経由せず、``tag`` の値をそのままキーバインド名として使います。
 
 ## Discord BOTプラグイン
 
@@ -1462,5 +1461,5 @@ http://localhost:11900/api/command?target=<プラグイン識別名>&command=<�
     * 受け取る側でデコードが必要です。
     * URL以外の場所（WebSocketコールの送信文字など）でもエンコードされる点に注意してください。
 
-!!! Warning "APIタグで発火した場合は空になります"
+!!! Warning "外部から呼ぶ名前で発火した場合は空になります"
     ``/api/command?command=exec&tag=…`` で発火したときは、発話にひもづいていないため**すべてのマクロが空文字**になります。マクロを使いたい場合は、発話をきっかけに動くルールとして設定してください。

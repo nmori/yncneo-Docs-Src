@@ -27,7 +27,7 @@
 
 ## 具体的仕様
 
-ゆかコネNEO でできることと、つなげられる相手の一覧です（v3.2.38 時点）。
+ゆかコネNEO でできることと、つなげられる相手の一覧です（v3.2.44 時点）。
 版の番号が付いているものは、その版から使えます。**v3.2.32 以降は開発版**です（[ダウンロード](download.md)）。
 
 |知りたいこと|答え|
@@ -43,11 +43,11 @@
 
 |声の行き先|入れ方|
 |:--|:--|
-|**パソコンの中だけ**|●マイクから入力（簡易）：日本語・英語。窓を開かずに使えます（v3.2.18～）<br>●オフライン認識：日本語向け・英語向け・多言語のモデルから選べます（Haas・Parakeet・Kotoba・Whisper・VOSK など）<br>●[Whisper音声認識](https://github.com/tyapa0/YukariWhisper)（tyapa0さん開発）<br>●[ゆーかねすぴれこ](https://harukei66494739.github.io/recognize/)（Haru_Keiさん開発）<br>●[Parapper](https://github.com/Parakeet-Inc/Parapper-ASR/)（Parakeet株式会社製）|
+|**パソコンの中だけ**|●マイクから入力（簡易）：日本語・英語。窓を開かずに使えます（v3.2.18～）<br>●オフライン認識：日本語向け・英語向け・多言語のモデルから選べます（Haas・Kanaria・ReazonSpeech・Parakeet・Kotoba・Whisper・VOSK など）<br>●[Whisper音声認識](https://github.com/tyapa0/YukariWhisper)（tyapa0さん開発）<br>●[ゆーかねすぴれこ](https://harukei66494739.github.io/recognize/)（Haru_Keiさん開発）<br>●[Parapper](https://github.com/Parakeet-Inc/Parapper-ASR/)（Parakeet株式会社製）|
 |**ブラウザのサービス**|●ブラウザ音声認識（Chrome / Edge）<br>●SpeechRecognitionWeb（ガムベックさん開発。ブラウザ音声認識のオプションで選びます）|
 |**スマホのアプリ**|●[UDトーク](https://udtalk.jp/)（Shamrock Records,Inc製）|
 |**そのほか**|●Windows 11 音声認識<br>●[ゆかりねっと](http://www.okayulu.moe/)（おかゆぅさん）と一緒に使う<br>●リモートより入力：SyncueSong などの配信の URL から（v3.2.18～）<br>●連携ツールのみ：ほかのツールから届いた文字を字幕にします|
-|**相手の声も**|●[Discord音声](v3.0/cs/cs_colab_discord_voice.md)：通話の相手の声を、話した人ごとに字幕にします（お試し版）|
+|**相手の声・PC の音も**|●[Ch2 相手の声](v3.0/startup/startup_basic.md#ch2)：通話の相手や動画の声を、自分の声と同時に字幕にします（v3.2.40～）<br>●[Discord音声](v3.0/cs/cs_colab_discord_voice.md)：通話の相手の声を、話した人ごとに字幕にします（お試し版）|
 
 どれを選ぶか迷ったら、[音声の入れ方](v3.0/startup/startup_basic.md#voice)を見てください。
 
@@ -102,7 +102,7 @@
 |**配信サイトとつなぐ**|●[Twitch](v3.0/plugin/plugin_twitch.md)<br>●[YouTube](v3.0/plugin/plugin_youtube.md)<br>●[ニコニコ生放送](v3.0/plugin/plugin_niconama.md)|
 |**コメントとつなぐ**|●[わんコメ](https://onecomme.com/)（アスティさん）<br>●[HTML5コメントジェネレータ](https://seesaawiki.jp/fcg/)（kilinさん）<br>●[HTML5コメントジェネレータ改](http://twinstraycat.kagome-kagome.com/commegene/commentgenerator_kai)（彼岸扇花さん）<br>●[コメントスクリーン](v3.0/plugin/plugin_comscr.md)|
 |**VR・メタバースで話す**|●[VRChat](v3.0/cs/cs_vrchat.md)<br>●[cluster](v3.0/plugin/plugin_clustertransfer.md)<br>●[VirtualCast](v3.0/plugin/plugin_vcas.md)<br>●[Resonite](v3.0/plugin/plugin_neosvr.md)|
-|**アバターを動かす**|●[VTube Studio](v3.0/plugin/plugin_VtubeStudio.md)（DenchiSoftさん）<br>●[バーチャルモーションキャプチャー](https://vmc.info/)（あきらさん）<br>●[VaNiiシリーズ](https://sabowl.sakura.ne.jp/gpsnmeajp/)（gpsnmeajpさん）|
+|**アバターを動かす**|●[VTube Studio](v3.0/plugin/plugin_VtubeStudio.md)（DenchiSoftさん）<br>●[バーチャルモーションキャプチャー](https://vmc.info/)（あきらさん）<br>●[VaNiiシリーズ](https://sabowl.sakura.ne.jp/gpsnmeajp/)（gpsnmeajpさん）<br>●[OSC を受けられるアプリ](v3.0/plugin/plugin_osctext.md)（v3.2.44～）|
 |**通話・会議・仕事で使う**|●[Discord](v3.0/plugin/plugin_dicord.md)<br>●[Zoom](v3.0/plugin/plugin_zoom.md)<br>●[Slack](v3.0/plugin/plugin_slackwebhook.md)<br>●[Teams](v3.0/plugin/plugin_teamswebhook.md)<br>●[Notion](v3.0/plugin/plugin_notion.md)|
 |**手元のボタンで操作する**|●[Stream Deck](v3.0/cs/cs_streamdeck.md)<br>●[ホットキー](v3.0/plugin/plugin_hotkey.md)<br>●[MIDI 機器](v3.0/plugin/plugin_midiinput.md)|
 |**ゲームの解説をする**|●[MTGA自動解説ツール](https://github.com/poslogithub/binary-dist/tree/main/mtga-commentary-automation)（ぽsさん）|
@@ -115,6 +115,8 @@
 |[辞書](v3.0/plugin/plugin_dictionary.md)・[ルビ](v3.0/plugin/plugin_ruby.md)|聞き間違いを直す、漢字にふりがなを付ける|
 |[声でコマンド](v3.0/plugin/plugin_commander.md)|話した言葉をきっかけに、場面の切り替えなどを動かす（v3.2.21～）|
 |[AI との会話](v3.0/plugin/plugin_GPT3.md)|AI に返事をさせる、口調を変える。ネットに送らない「この PC の AI」は v3.2.35～|
+|[AI に絵を描かせる](v3.0/plugin/plugin_aiimage.md)|話した言葉をきっかけに、AI が絵を描く（v3.2.44～）|
+|[字幕だけのウィンドウ](v3.0/startup/startup_basic.md#ear)|本体を隠して、字幕だけを小さな窓で見る（v3.2.40～）|
 |[字幕をファイルに残す](v3.0/plugin/plugin_exporter.md)|SRT・VTT など、動画編集で使える形で書き出す|
 |録画に字幕を付ける|録画の隣に字幕を保存する、録画から字幕を作る（v3.2.31～）|
 

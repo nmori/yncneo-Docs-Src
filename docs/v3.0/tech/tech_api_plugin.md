@@ -1423,7 +1423,6 @@ http://localhost:11900/api/command?target=<プラグイン識別名>&command=<�
 |``/Translate1.txt``～``/Translate4.txt``|同上|翻訳1～翻訳4の字幕|
 |``/Summary.txt``|同上|要約|
 |``/Footnote.txt``|同上|脚注|
-|``/api/screenshot``|clusterウェブトリガ|直近のスクリーンショット画像|
 |``/comment.json`` ``/api/comments``|わんコメテンプレ連携|わんコメ形式のコメントJSON|
 |``/style.css`` ``/Templates/…``|同上|テンプレート用のCSSや素材|
 |``/Plugin_TalkHistory/karte.html``|会話の記録|喋りカルテのダッシュボード|

@@ -231,8 +231,8 @@ Windows 標準の **WebView2** へ切り替わりました。
 
 対象プラグイン（抜粋）：正規表現、色の変更、HTTPコール、WebSocketコール、ホットキー、音源再生、
 辞書、OBS連携 WSv5、NeosVR、VTubeStudio、Slack/Teams/Discord Webhook、Notion、コメジェネ、
-UDP通信、表示拡張、ゆかコネ互換、VaNii、動画再生、フォト読み込み、文字変換、強制整形、MTGカード、
-SofTalk、棒読みちゃん、ノムリッシュ、VRオーバーレイ、配信ソフト向けテキスト出力 ほか
+UDP通信、表示拡張、VaNii、動画再生、フォト読み込み、文字変換、強制整形、MTGカード、
+SofTalk、棒読みちゃん、VRオーバーレイ、配信ソフト向けテキスト出力 ほか
 
 ## 2-4. 読み上げプラグインが大きく変わりました
 

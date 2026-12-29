@@ -329,14 +329,9 @@ ID はアプリの一覧に対応する番号です。`engine` 列は `/api/setT
 
 **公式ドキュメント**: [OBSできれいに出す](../cs/cs_obs.md)
 
-### 行数制限
+### 行数制限（v3.2.39 で廃止）
 
-| 設定 | 型 | デフォルト | 説明 |
-|-----|---|---------|------|
-| `ViewAtLimitLine0` | bool | true | 行制限1を有効化 |
-| `ViewAtLimitLine1` | bool | false | 行制限2を有効化 |
-| `ViewAtLimitLine2` | bool | false | 行制限3を有効化 |
-| `LimitDialogMode` | int | 0 | ダイアログ制限モード |
+`ViewAtLimitLine0`〜`2` は、古い設定を読むためだけに残っています。行数は、テンプレートの個別設定 `rows`（`auto` / `1` / `2`）で決めます（スマート・多言語・電光掲示板）。
 
 ---
 

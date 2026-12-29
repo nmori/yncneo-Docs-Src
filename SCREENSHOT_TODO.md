@@ -67,3 +67,18 @@ MIDI 入力「割り当て」、OBS 連携 WSv4「シーン切り替え」、Pyt
 | startup_asr_offline | オフライン認識の窓は、マイクを使うため撮らなかった |
 | plugin_enabled_p2 | 別のツール（プラグイン設定ツール）の画面 |
 | プラグインの一部（viewextend_emphasis・pcfont、regexp_live、regexp_color_p4、playsound_1、playvoice の一部、vrchat_osc_value、commander、dictionary_sections、dynamickeeptime_graph、setlistplayer、replacefwords、mtgcard_2） | 見本のデータや接続が要る |
+
+## v3.2.44 で古くなった画像（未撮影）
+
+説明文は v3.2.44 に合わせてある。画像だけが前の画面のまま。
+
+| ページ | 画像 | 違うところ |
+|:--|:--|:--|
+| v3.0/startup/startup_basic.md | startup_voice_options.png | 「音声の入れ方」は、左の並びで選んだ区切りだけを出すようになった |
+| v3.0/startup/startup_basic.md | （新規）Ch2 相手の声・字幕だけのウィンドウ | まだ画像が無い |
+| v3.0/plugin/plugin_OBS5.md・plugin_OBSFile.md・plugin_twitch.md | obs5_6 / obsfile_4 / twitch_3 | 「まとめ方」の欄が共通になった |
+| v3.0/plugin/plugin_replacefwords.md | replacefwords_1.png | 共用の辞書の行が増え、「きつい言い回し」のページができた |
+| v3.0/plugin/plugin_ConvertString.md | convertstring_1.png | 「関西弁にする」が無くなった |
+| v3.0/plugin/plugin_GPT3.md | gpt3_* | 左の一覧から「画像」が無くなった。「字幕の加工」の画像は外した |
+| v3.0/plugin/plugin_aiimage.md・plugin_osctext.md | （新規）設定画面 | まだ画像が無い |
+| v3.0/startup/startup_layout.md | 切り抜き文字などの表示例 | まだ画像が無い |

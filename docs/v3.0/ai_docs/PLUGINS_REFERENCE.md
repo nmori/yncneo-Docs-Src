@@ -46,7 +46,7 @@
 
 ### 対象プラグイン（60 本）
 
-Bouyomi / Browser / CaptionShare / ClipBoard / ClusterTransfer / ClusterTrigger / CommentGen / ComScr / ConvertString / Delay / Dictionary / Discord / DiscordWebHook / DynamicKeepTime / Exporter / ForceStyle / GPT3 / HotKey / HTTPCall / InfoGraphics / LyricAssist / MediaPlayer / MidiInput / MTGCard / NEOSVR / NicoNama / NodeHost / Nomlish / Notion / OBS / OBS5 / OBSFile / OCComm / OCTemplateGen / PhotoPickUP / PlaySound / PlayVoice / PythonUnit / RegExp / RegExpColor / replaceFWords / Ruby / SlackWebHook / Softalk / Startup / TeamsWebHook / Twitch / UDPUnit / Update / VaNii / VCas / ViewCompat / ViewExtend / VMC / VRCHAT_OSC / VROverlay / VtubeStudio / WSCall / Youtube / Zoom
+Bouyomi / Browser / CaptionShare / ClipBoard / ClusterTransfer / ClusterTrigger / CommentGen / ComScr / ConvertString / Delay / Dictionary / Discord / DiscordWebHook / DynamicKeepTime / Exporter / ForceStyle / GPT3 / HotKey / HTTPCall / InfoGraphics / LyricAssist / MediaPlayer / MidiInput / MTGCard / NEOSVR / NicoNama / NodeHost / Notion / OBS / OBS5 / OBSFile / OCComm / OCTemplateGen / PhotoPickUP / PlaySound / PlayVoice / PythonUnit / RegExp / RegExpColor / replaceFWords / Ruby / SlackWebHook / Softalk / Startup / TeamsWebHook / Twitch / UDPUnit / Update / VaNii / VCas / ViewExtend / VMC / VRCHAT_OSC / VROverlay / VtubeStudio / WSCall / Youtube / Zoom
 
 作業用の窓（会話の記録 / YouTube タイムコード）も WPF になりました。直接入力・入力支援・翻訳発話連携は設定画面を持ちません。
 
@@ -489,8 +489,8 @@ DataGridView (`ReplaceWordsRecogList`):
 |---------|------|------|
 | 翻訳注釈を取り除く | CheckBox (`DeepLFixed`) | DeepL注釈削除 |
 | 置換処理の精度向上 | CheckBox (`ReplaceAssist`) | マッチング改善 |
-| 共用NGワード辞書を適用 | CheckBox (`NGWordDic`) | NG辞書有効化 |
-| NG辞書更新 | Button (`dictionaly_update`) | 辞書更新 |
+
+共用の NG ワード辞書は、v3.2.44 で [不適切語の置換](../plugin/plugin_replacefwords.md) へ移りました。
 
 **GroupBox: 辞書のテスト (Trial Run)**
 
@@ -587,7 +587,7 @@ DataGridView (`dgv_Sound`) でホットキー設定:
 **Purpose**: OpenAI GPT integration for text generation
 
 !!! warning "v3.1（ゆかコネNEO v3.0.18 以降）で作り直されました。下の表は旧画面です"
-    * 設定画面は **7 ページ**（使う AI／人格／会話／記憶／字幕の加工／画像／提案）。項目名は [GPT3整形/AIアシスタント](../plugin/plugin_GPT3.md) を正としてください。
+    * 設定画面は **7 ページ**（使う AI／会話／まとめ／人格／記憶／字幕の加工／提案）。画像は [AI画像](../plugin/plugin_aiimage.md)、きつい言い回しは [不適切語の置換](../plugin/plugin_replacefwords.md#harsh) へ移った（v3.2.44）。項目名は [GPT3整形/AIアシスタント](../plugin/plugin_GPT3.md) を正としてください。
     * **使う AI（経路）が 4 通り**: 本体の翻訳エンジンの AI（既定・従来どおり）／この PC の AI（オフライン）／ブラウザの AI／Ollama など OpenAI 互換。**無料の経路は API キー不要** → [使う AI](../plugin/plugin_GPT3.md#route)
     * **人格**（名前・話し方）・**記憶**（`Plugin_GPT3_Memory\(人格名)\` に保存）・**声だけで会話を続ける会話モード**が増えた（既定はオフ）→ [人格](../plugin/plugin_GPT3.md#persona) / [会話モード](../plugin/plugin_GPT3.md#conversation-mode) / [記憶](../plugin/plugin_GPT3.md#memory)
     * 字幕の加工は 6 秒で諦めて元の文を出す（本体はフックを 8 秒で打ち切るため）
@@ -713,7 +713,7 @@ DataGridView (`DicFix`) でHTTPルール管理:
 ---
 
 ### Plugin_TalkHistory - 会話履歴管理
-**Purpose**: Conversation logging and MCP server
+**Purpose**: Conversation logging（MCP の受け口 TCP 8765 は v3.2.44 で廃止）
 
 #### ConfigWindow構造: 4つのGroupBox
 

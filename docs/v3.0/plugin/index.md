@@ -71,14 +71,12 @@
 |プラグイン名|できるようになること|詳細|
 |------------|-------------------|-----|
 |辞書|専門用語や名前を正しく認識できるようになる|[詳しく見る](plugin_dictionary.md)|
-|正規表現|細かいルールで文字を自動修正できる|[詳しく見る](plugin_regexp.md)|
-|ノムリッシュ変換|文章をノムリッシュ調に変換して楽しめる|[詳しく見る](plugin_nomlish.md)|
-|文字変換|漢字やカタカナなど文字種を自由に変換できる|[詳しく見る](plugin_ConvertString.md)|
+|言葉の置き換え（正規表現）|細かいルールで文字を自動修正できる|[詳しく見る](plugin_regexp.md)|
+|文字変換|英数字を全角・半角・大文字にそろえられる|[詳しく見る](plugin_ConvertString.md)|
 |改行と長さの調整（旧名：強制整形）|字幕の改行や区切りを自分で設定できる|[詳しく見る](plugin_forcestyle.md)|
 |ルビ付与|難しい漢字にふりがなをつけられる|[詳しく見る](plugin_ruby.md)|
-|ゆかコネ互換|文字幅と文字サイズを自動調整して、旧ゆかコネと同じ見え方にできる|[詳しく見る](plugin_viewcompat.md)|
-|不適切語の置換|不適切な言葉を自動で検出して置き換えられる|[詳しく見る](plugin_replacefwords.md)|
-|GPT3整形/AIアシスタント|AIが字幕を整形したり会話に応答してくれる|[詳しく見る](plugin_GPT3.md)|
+|不適切語の置換|NG ワードやきつい言い回しを、字幕に出す前に伏せられる|[詳しく見る](plugin_replacefwords.md)|
+|AIフィルタ／AIアシスタント|AIが字幕を整形したり会話に応答してくれる|[詳しく見る](plugin_GPT3.md)|
 |口調チェンジャー|字幕の日本語を、お嬢様風・執事風・関西弁風・武士風など 18 の口調に変えられる（PC の中だけで動きます）|[詳しく見る](plugin_expressionfilter.md)|
 
 ### 表示関連 { #display }
@@ -90,10 +88,11 @@
 |内蔵ブラウザ|ブラウザ内で字幕表示をカスタマイズできる|[詳しく見る](plugin_browser.md)|
 |歌詞支援|歌っている曲の歌詞を表示できる|[詳しく見る](plugin_LyricAssist.md)|
 |フォト読み込み|特定の言葉で画像を表示できる|[詳しく見る](plugin_photopickup.md)|
-|表示拡張(スタンプ)|文字の代わりに絵文字やスタンプを表示できる|[詳しく見る](plugin_viewextend.md)|
+|表示効果（エフェクト付与）|文字の代わりに絵文字やスタンプを表示できる|[詳しく見る](plugin_viewextend.md)|
 |色の変更(β)|条件に合わせて色や表現を変更します|[詳しく見る](plugin_regexp_color.md)|
 |遅延|字幕の表示タイミングを調整できる|[詳しく見る](plugin_delay.md)|
 |表示時間の自動調整|文字数に応じて字幕の表示時間を自動で変えられる|[詳しく見る](plugin_dynamickeeptime.md)|
+|AI画像|話した言葉をきっかけに、AI に絵を描かせられる（v3.2.44～）|[詳しく見る](plugin_aiimage.md)|
 |インフォグラフィックス(実験的)|会話の内容を図にして表示できる|[詳しく見る](plugin_infographics.md)|
 
 ### Windows連携 { #windows }
@@ -131,6 +130,7 @@ Windowsの他の機能と連携できます。
 |VRオーバーレイ|VR空間に字幕をオーバーレイ表示できる|[詳しく見る](plugin_vroverlay.md)|
 |ばもきゃ連携|VMCProtocolで3Dモデルと連動できる|[詳しく見る](plugin_vmc.md)|
 |MTGカード支援|MTGカードを自動で表示できる|[詳しく見る](plugin_MTGCard.md)|
+|OSC字幕送信|字幕を、OSC を受けられるアプリへ送れる（v3.2.44～）|[詳しく見る](plugin_osctext.md)|
 |VTubeStudio連携|VTubeStudioの画面に字幕を表示できる|[詳しく見る](plugin_VtubeStudio.md)|
 
 ### プラットフォーム連携 { #platform }
@@ -142,18 +142,18 @@ Windowsの他の機能と連携できます。
 |clusterウェブトリガ|clusterのギミックを音声で操作できる|[詳しく見る](plugin_cluster_wtrig.md)|
 |clusterチャット転送|clusterのチャットに自分の声を表示できる|[詳しく見る](plugin_clustertransfer.md)|
 |バーチャルキャスト連携|バーチャルキャストで字幕を表示できる|[詳しく見る](plugin_vcas.md)|
-|VRChat OSC連携|VRChatで自分の声を字幕として表示できる|[詳しく見る](plugin_vrchat_osc.md)|
+|VRChat 連携 (チャットボックス・OSC)|VRChatで自分の声を字幕として表示できる|[詳しく見る](plugin_vrchat_osc.md)|
 |Resonite 連携|Resoniteで字幕を表示できる|[詳しく見る](plugin_neosvr.md)|
-|Discord BOT連携|Discordのチャットに自動で字幕を送信できる|[詳しく見る](plugin_dicord.md)|
-|Discord Webhook連携|Discordのチャンネルに字幕を転送できる|[詳しく見る](plugin_dicordwebhook.md)|
+|Discord連携(bot)|Discordのチャットに自動で字幕を送信できる|[詳しく見る](plugin_dicord.md)|
+|Discord連携(Webhook)|Discordのチャンネルに字幕を転送できる|[詳しく見る](plugin_dicordwebhook.md)|
 |Notion連携|Notionに字幕内容を自動記録できる|[詳しく見る](plugin_notion.md)|
 |Twitchチャット連携|Twitchチャットに字幕を送信できる|[詳しく見る](plugin_twitch.md)|
 |ニコニコ生放送連携|ニコニコ生放送のコメントとして字幕を送信できる|[詳しく見る](plugin_niconama.md)|
 |YouTube Live字幕送信|YouTube Liveのクローズドキャプションを使える|[詳しく見る](plugin_youtube.md)|
 |YouTube タイムコード生成|動画編集用のタイムコードを自動生成できる|[詳しく見る](plugin_youtubetimecode.md)|
 |ZOOM連携|ZOOMミーティングで字幕を表示できる|[詳しく見る](plugin_zoom.md)|
-|Slack Webhook連携|Slackのチャンネルに字幕を送信できる|[詳しく見る](plugin_slackwebhook.md)|
-|Teams Webhook連携|Teamsのチャンネルに字幕を送信できる|[詳しく見る](plugin_teamswebhook.md)|
+|Slack連携(Webhook)|Slackのチャンネルに字幕を送信できる|[詳しく見る](plugin_slackwebhook.md)|
+|Teams連携(Webhook)|Teamsのチャンネルに字幕を送信できる|[詳しく見る](plugin_teamswebhook.md)|
 |コメントスクリーン連携|コメントスクリーンと連携できる|[詳しく見る](plugin_comscr.md)|
 
 ### API・ツール拡張 { #api }
@@ -167,7 +167,6 @@ Windowsの他の機能と連携できます。
 |WebSocketコール|WebSocketで他のアプリと通信できる|[詳しく見る](plugin_wscall.md)|
 |UDP通信|UDP通信で字幕データを送信できる|[詳しく見る](plugin_udpunit.md)|
 |ファイル出力|字幕データをファイルに保存できる|[詳しく見る](plugin_exporter.md)|
-|会話の記録|話した内容を記録して、あとから見返したり書き出したりできる|[詳しく見る](plugin_talkhistory.md)|
 |字幕共有|自分の字幕（原文・翻訳）を共有コードで相手に届けたり、相手の字幕を受け取ったりできる（v3.0 新規）|[詳しく見る](plugin_captionshare.md)|
 |Node.jsアプリ連携|Node.js で作られた字幕表示などのアプリを、黒い画面なしでゆかコネNEO と一緒に動かせる（v3.0 新規）|[詳しく見る](plugin_nodehost.md)|
 |Python連携|Pythonスクリプトで独自機能を作れる|[詳しく見る](plugin_pythonunit.md)|
@@ -183,6 +182,7 @@ Windowsの他の機能と連携できます。
 |------------|-------------------|-----|
 |直接入力|キーボードから直接入力できる|[詳しく見る](plugin_directinput.md)|
 |入力支援|メモ帳のような画面から文章を入力できる|[詳しく見る](plugin_InputAssist.md)|
+|会話履歴とアドバイス|話した内容を記録して、あとから見返したり書き出したりできる|[詳しく見る](plugin_talkhistory.md)|
 |起動支援|PCが起動したときに自動で立ち上がるようにできる|[詳しく見る](plugin_startup.md)|
 
 <div class="tips-box">

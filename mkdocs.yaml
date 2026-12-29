@@ -137,6 +137,8 @@ plugins:
           'plugin/plugin_ConvertString.md': 'v3.0/plugin/plugin_ConvertString.md'
           'plugin/plugin_forcestyle.md': 'v3.0/plugin/plugin_forcestyle.md'
           'plugin/plugin_ruby.md': 'v3.0/plugin/plugin_ruby.md'
+          'plugin/plugin_aiimage.md': 'v3.0/plugin/plugin_aiimage.md'
+          'plugin/plugin_osctext.md': 'v3.0/plugin/plugin_osctext.md'
           'plugin/plugin_viewcompat.md': 'v3.0/plugin/plugin_viewcompat.md'
           'plugin/plugin_replacefwords.md': 'v3.0/plugin/plugin_replacefwords.md'
           'plugin/plugin_GPT3.md': 'v3.0/plugin/plugin_GPT3.md'
@@ -371,6 +373,8 @@ not_in_nav: |
   /v3.0/guide/setup_test.md
   /v3.0/plugin/plugin_MoviePickup.md
   /v3.0/plugin/plugin_captioner.md
+  /v3.0/plugin/plugin_nomlish.md
+  /v3.0/plugin/plugin_viewcompat.md
 
 # URL (ファイルの場所) は動かさず、並べ方だけをここで決める。
 # アプリとプラグインの「使い方」ボタンが、ページの URL を直接開くため。
@@ -446,11 +450,9 @@ nav:
         - 認識の修正や変換:
           - 辞書: 'v3.0/plugin/plugin_dictionary.md'
           - 正規表現: 'v3.0/plugin/plugin_regexp.md'
-          - ノムリッシュ変換: 'v3.0/plugin/plugin_nomlish.md'
           - 文字変換: 'v3.0/plugin/plugin_ConvertString.md'
           - 強制整形: 'v3.0/plugin/plugin_forcestyle.md'
           - ルビ付与: 'v3.0/plugin/plugin_ruby.md'
-          - ゆかコネ互換: 'v3.0/plugin/plugin_viewcompat.md'
           - 不適切語の置換: 'v3.0/plugin/plugin_replacefwords.md'
           - GPT3整形/AIアシスタント: 'v3.0/plugin/plugin_GPT3.md'
           - 口調チェンジャー: 'v3.0/plugin/plugin_expressionfilter.md'
@@ -458,6 +460,7 @@ nav:
           - 内蔵ブラウザ: 'v3.0/plugin/plugin_browser.md'
           - 歌詞支援: 'v3.0/plugin/plugin_LyricAssist.md'
           - フォト読み込み: 'v3.0/plugin/plugin_photopickup.md'
+          - AI画像: 'v3.0/plugin/plugin_aiimage.md'
           - 表示拡張(スタンプ): 'v3.0/plugin/plugin_viewextend.md'
           - 色の変更(β): 'v3.0/plugin/plugin_regexp_color.md'
           - 遅延: 'v3.0/plugin/plugin_delay.md'
@@ -476,6 +479,7 @@ nav:
           - ばもきゃ連携: 'v3.0/plugin/plugin_vmc.md'
           - MTGカード支援: 'v3.0/plugin/plugin_MTGCard.md'
           - VTubeStudio連携: 'v3.0/plugin/plugin_VtubeStudio.md'
+          - OSC字幕送信: 'v3.0/plugin/plugin_osctext.md'
         - プラットフォーム連携:
           - clusterウェブトリガ: 'v3.0/plugin/plugin_cluster_wtrig.md'
           - clusterチャット転送: 'v3.0/plugin/plugin_clustertransfer.md'

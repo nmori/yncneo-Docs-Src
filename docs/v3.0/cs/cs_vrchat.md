@@ -40,7 +40,7 @@ VRChat連携を始める前に、以下のものが必要です：
 <div class="step-guide">
   <div class="step-item">
     <h3>プロフィールを設定する</h3>
-    <p>上のタブ <strong>ホーム</strong> → <strong>マイプロフィール</strong> で、自分の名前と話す言語を設定します</p>
+    <p>上のタブ <strong>音声と翻訳</strong> → <strong>音声の入れ方</strong> → <strong>Ch1 自分の声</strong> で、自分の名前と話す言語を設定します</p>
     <div class="annotated-image">
       <img src="../images/cs_vrchat_p4.png" alt="プロフィール設定画面">
     </div>

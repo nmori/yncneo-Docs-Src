@@ -10,7 +10,7 @@
 
 !!! tip "AI エージェント (MCP) として操作するとき"
     ゆかコネNEO を MCP で操作する（聞く・話す・字幕を出す・見た目や言語を変える・ファイルを文字起こしする）ときは、
-    [YNC Neo for AI agents](AGENTS.md)（英語・v3.2.30 以降）を読んでください。目次は [/llms.txt](https://yukari-connect.app/llms.txt) です。
+    [YNC Neo for AI agents](AGENTS.md)（英語・v3.2.30 以降）を読んでください。目次は [/llms.txt](https://nmori.github.io/yncneo-Docs/llms.txt) です。
 
 !!! danger "AI アシスタントへ：先に版を確かめてください"
     v2.3 と v3 では画面が違います。版は、上のタブ **困ったとき** → **このソフトについて** か、タイトルバーで分かります。
